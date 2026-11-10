@@ -22,24 +22,51 @@ This repository contains a minimal Django project with no apps or models. Build 
 
 The project is submitted by committing and pushing to the main branch of this repository.
 
-## Setup to run locally
+## Setup to run locally (on terminal)
+
+Open a terminal, navigate to the folder you want to keep your project in (e.g. `cd ~/Documents/Code`), and run:
 
 ```bash
+git clone LINK-TO-THIS-REPOSITORY
+cd NAME-OF-THIS-REPOSITORY
 python -m venv .venv
 source .venv/bin/activate          # macOS/Linux
 .venv\Scripts\activate             # Windows
 pip install -r requirements.txt
 cp .env.example .env
-```
-
-The values in `.env.example` work as they are for local development, so no editing is needed to get started.
-
-```bash
 python manage.py migrate
 python manage.py runserver
 ```
 
+The values in `.env.example` work as they are for local development, so no editing is needed to get started.
+
 Then access the server at http://localhost:8000
+
+## Setup to run locally (in PyCharm)
+
+1) Open a terminal, navigate to the folder you want to keep your project in (e.g. `cd ~/Documents/Code`), and clone
+   this repository with `git clone LINK-TO-THIS-REPOSITORY`
+2) Open the repository with PyCharm. You can do this by going file->open and selecting the cloned folder
+3) Configure your project interpreter. Go to file->settings, select Python Interpreter under `Project: NAME-OF-THIS-REPOSITORY`,
+   and click Add Interpreter->Add Local Interpreter
+![screenshot for adding interpreter](readme_assets/add-interpreter.PNG)
+4) Choose the default settings and click OK
+![screenshot for virtualenv settings](readme_assets/confirm-interpreter.PNG)
+5) Open PyCharm's terminal (View->Tool Windows->Terminal) and run these commands:
+
+   ```bash
+   pip install -r requirements.txt
+   cp .env.example .env
+   python manage.py migrate
+   ```
+
+   The values in `.env.example` work as they are for local development, so no editing is needed to get started.
+6) Create a run configuration:
+![edit run configs](readme_assets/edit-run-configuration.png)
+7) Configure it to run `manage.py` with the parameter `runserver`:
+![finished run config](readme_assets/finished-run-configuration.png)
+8) Run the server by clicking the play button for the run configuration you set up
+9) Navigate to http://localhost:8000! Your app should load.
 
 ## Configuration Notes
 
