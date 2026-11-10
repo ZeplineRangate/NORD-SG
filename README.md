@@ -22,6 +22,19 @@ This repository contains a minimal Django project with no apps or models. Build 
 
 The project is submitted by committing and pushing to the main branch of this repository.
 
+## Project Setup Lab Instructions
+
+1) If using a personal laptop, install PyCharm and Git. See [video for installing git on Windows](https://portal.carleton.university/c/bit2008/lecture-13-intro-to-git-and-python/files/git-install-video-windows.mp4)
+2) If using a lab PC, run the following command in your terminal to set the git commit editor to nano:
+
+   ```bash
+   git config --global core.editor nano
+   ```
+3) Follow the **Setup to run locally** guide. I recommend the (in PyCharm) version, but you can fall back to the terminal
+   version if you have trouble with PyCharm.
+4) Edit your README file on your computer (don't use the web interface at github.com to edit the file)
+5) Commit this change and push to github by using `git add .`, `git commit -m 'update readme'`, `git push origin main`
+
 ## Setup to run locally (in terminal)
 
 Open a terminal, navigate to the folder you want to keep your project in (e.g. `cd ~/Documents/Code`), and run:
@@ -63,10 +76,6 @@ Then access the server at http://localhost:8000
 ![finished run config](readme_assets/finished-run-configuration.png)
 8) Run the server by clicking the play button for the run configuration you set up
 9) Navigate to http://localhost:8000! Your app should load.
-
-## Project Setup Lab Instructions
-
-1) Show your working project to a TA
 
 ## Configuration Notes
 
