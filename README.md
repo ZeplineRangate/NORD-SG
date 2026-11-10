@@ -4,7 +4,7 @@ Due: Nov 30th, 11:59PM
 
 | Grading Criteria | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Weight |
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-| Functionality    | *Functionality doesn't count if the app doesn't run.*<br>20 points – core features implemented<br>10 points – app functions without errors or crashes, even with unexpected input                                                                                                                                                                                                                                                                                                                                                                                                                                          | 30     |
+| Functionality    | *Note – functionality doesn't count if the app doesn't run.*<br>20 points – core features implemented<br>10 points – app functions without errors or crashes, even with unexpected input                                                                                                                                                                                                                                                                                                                                                                                                                                          | 30     |
 | Data Management  | 5 points - stores and retrieves data using a database<br>10 points - relationships between models appropriately defined<br>5 points - use of more advanced features like model methods or abstract classes                                                                                                                                                                                                                                                                                                                                                                                                                 | 20     |
 | Code Quality     | 5 points - logical organization of components into apps, views, models, templates<br>5 points - code is readable with comments where appropriate and meaningful variable/function names<br>5 points - DRY principle - code should not be duplicated                                                                                                                                                                                                                                                                                                                                                                       | 15     |
 | Documentation    | README contains detailed information on how to set up and run project, with the only assumption being that Python 3 is installed on the system.<br>*I strongly recommend you actually TEST your installation instructions on a lab computer that you didn't develop your project on.*                                                                                                                                                                                                                                                                                                                                     | 10     |
@@ -22,7 +22,7 @@ This repository contains a minimal Django project with no apps or models. Build 
 
 The project is submitted by committing and pushing to the main branch of this repository.
 
-## Setup to run locally (on terminal)
+## Setup to run locally (in terminal)
 
 Open a terminal, navigate to the folder you want to keep your project in (e.g. `cd ~/Documents/Code`), and run:
 
@@ -38,8 +38,6 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-The values in `.env.example` work as they are for local development, so no editing is needed to get started.
-
 Then access the server at http://localhost:8000
 
 ## Setup to run locally (in PyCharm)
@@ -52,21 +50,23 @@ Then access the server at http://localhost:8000
 ![screenshot for adding interpreter](readme_assets/add-interpreter.PNG)
 4) Choose the default settings and click OK
 ![screenshot for virtualenv settings](readme_assets/confirm-interpreter.PNG)
-5) Open PyCharm's terminal (View->Tool Windows->Terminal) and run these commands:
+5) Open PyCharm's terminal ( >_ Terminal icon on the bottom left in PyCharm or View->Tool Windows->Terminal) and run these commands:
 
    ```bash
    pip install -r requirements.txt
    cp .env.example .env
    python manage.py migrate
    ```
-
-   The values in `.env.example` work as they are for local development, so no editing is needed to get started.
 6) Create a run configuration:
 ![edit run configs](readme_assets/edit-run-configuration.png)
 7) Configure it to run `manage.py` with the parameter `runserver`:
 ![finished run config](readme_assets/finished-run-configuration.png)
 8) Run the server by clicking the play button for the run configuration you set up
 9) Navigate to http://localhost:8000! Your app should load.
+
+## Project Setup Lab Instructions
+
+1) Show your working project to a TA
 
 ## Configuration Notes
 
