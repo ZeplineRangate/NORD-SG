@@ -34,6 +34,7 @@ The project is submitted by committing and pushing to the main branch of this re
    version if you have trouble with PyCharm.
 4) Edit your README file on your computer (don't use the web interface at github.com to edit the file)
 5) Commit this change and push to github by using `git add .`, `git commit -m 'update readme'`, `git push origin main`
+6) Show your working project and changed README to a TA
 
 ## Setup to run locally (in terminal)
 
