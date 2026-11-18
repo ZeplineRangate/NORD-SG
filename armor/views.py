@@ -1,4 +1,7 @@
-from django.http import HttpResponse
+from django.shortcuts import render
+from .models import Armor
+
 
 def index(request):
-    return HttpResponse('<h1>Norvinsk District Survival Guide - Armor Database</h1>')
+    records = Armor.objects.all()
+    return render(request, 'armor/index.html', {'records': records})
