@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,12 +7,56 @@
 </head>
 <body>
     <h1>Norvinsk District Survival Guide</h1>
+
     <h2>Armor Database</h2>
 
     <ul>
-        {% for record in records %}
-            <li>{{ record }}</li>
+        {% for armor in armors %}
+            <li>
+                {{ armor.name }} -
+                Class: {{ armor.armor_class }} -
+                Durability: {{ armor.durability }}
+            </li>
+        {% empty %}
+            <li>No armor records found.</li>
         {% endfor %}
     </ul>
+
+    <h2>Ammunition Database</h2>
+
+    <ul>
+        {% for ammo in ammunitions %}
+            <li>
+                {{ ammo.name }} -
+                Caliber: {{ ammo.caliber }} -
+                Penetration: {{ ammo.penetration }} -
+                Damage: {{ ammo.damage }} -
+                Armor Damage: {{ ammo.armorDamage }} -
+                Muzzle Velocity: {{ ammo.muzzleV }}
+
+                <form method="post"
+                      action="{% url 'delete-ammunition' ammo.pk %}"
+                      style="display: inline;">
+                    {% csrf_token %}
+                    <button type="submit">Delete</button>
+                </form>
+            </li>
+        {% empty %}
+            <li>No ammunition records found.</li>
+        {% endfor %}
+
+    </ul>
+
+    <h2>Add New Ammunition</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Add Ammunition</button>
+    </form>
+
+
 </body>
 </html>
