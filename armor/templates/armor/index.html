@@ -57,6 +57,65 @@
         <button type="submit">Add Ammunition</button>
     </form>
 
+    <h2>Weapon Database</h2>
+
+    <form method="get" action="{% url 'index' %}">
+        <input type="text" name="q" placeholder="Search weapons..." value="{{ query }}">
+
+        <select name="category">
+            <option value="">All Categories</option>
+
+            <option value="AR"
+                    {% if category == "AR" %}selected{% endif %}>
+                Assault rifle
+            </option>
+
+            <option value="MG"
+                    {% if category == "MG" %}selected{% endif %}>
+                Machinegun
+            </option>
+
+            <option value="SMG"
+                    {% if category == "SMG" %}selected{% endif %}>
+                Submachine gun
+            </option>
+
+            <option value="SAR"
+                    {% if category == "SAR" %}selected{% endif %}>
+                Semi-auto rifle
+            </option>
+
+            <option value="RF"
+                    {% if category == "RF" %}selected{% endif %}>
+                Bolt-action rifle
+            </option>
+
+            <option value="HG"
+                    {%  if category == "HG" %}selected{% endif %}>
+                Handgun (Pistol)
+            </option>
+
+            <option value="SG"
+                    {%  if category == "SG" %}selected{% endif %}>
+                Shotguns
+            </option>
+        </select>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <ul>
+        {% for weapon in weapons %}
+        <li>
+            <a href="{% url 'weapon-detail' weapon.pk %}" target = _blank>
+                {{ weapon.name }}
+            </a>
+        </li>
+            {% empty %}
+                <li>No weapon records found.</li>
+        {% endfor %}
+    </ul>
+
 
 </body>
 </html>

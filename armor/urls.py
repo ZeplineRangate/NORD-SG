@@ -9,4 +9,10 @@ urlpatterns = [
         views.delete_ammunition,
         name='delete-ammunition'
     ),
+
+    path(
+        'weapons/<int:pk>/',
+        views.weapon_detail,
+        name='weapon-detail'
+    ),
 ]

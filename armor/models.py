@@ -20,3 +20,16 @@ class Ammunition(models.Model):
 
     def __str__(self):
         return self.name
+
+class Weapon(models.Model):
+    name = models.CharField(max_length=255)
+    category = models.CharField(max_length=255, default = "Unknown")
+    caliber = models.CharField(max_length=50)
+    fire_rate = models.IntegerField(default=0)
+    ergonomics = models.IntegerField(default=0)
+    vertical_recoil = models.IntegerField(default=0)
+    horizontal_recoil = models.IntegerField(default=0)
+    description = models.TextField(blank=True)
+
+    def __str__(self):
+        return self.name

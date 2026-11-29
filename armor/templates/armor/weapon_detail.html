@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ weapon.name }} | NORD-SG</title>
+</head>
+<body>
+    <h1>{{ weapon.name }}</h1>
+
+    <h2>Weapon Information</h2>
+
+    <p>Category: {{ weapon.category }}</p>
+    <p>Caliber: {{ weapon.caliber }}</p>
+    <p>Fire Rate: {{ weapon.fire_rate }} RPM</p>
+    <p>Ergonomics: {{ weapon.ergonomics }}</p>
+    <p>Vertical Recoil: {{ weapon.vertical_recoil }}</p>
+    <p>Horizontal Recoil: {{ weapon.horizontal_recoil }}</p>
+
+    <h2>Description</h2>
+    <p>{{ weapon.description }}</p>
+
+    <a href="{% url 'index' %}">Back to Home</a>
+</body>
+</html>
