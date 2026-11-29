@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weapon Database - NORD-SG</title>
+</head>
+<body>
+    <h1>Weapon Database</h1>
+
+    <form method="get" action="{% url 'weapon-list' %}">
+        <input
+            type="text"
+            name="q"
+            placeholder="Search weapons..."
+            value="{{ query }}"
+        >
+
+        <select name="category">
+            <option value="">All Categories</option>
+
+            <option value="AR"
+                {% if category == "AR" %}selected{% endif %}>
+                Assault Rifle
+            </option>
+
+            <option value="MG"
+                {% if category == "MG" %}selected{% endif %}>
+                Machinegun
+            </option>
+
+            <option value="SMG"
+                {% if category == "SMG" %}selected{% endif %}>
+                Submachine gun
+            </option>
+
+            <option value="SAR"
+                {% if category == "SAR" %}selected{% endif %}>
+                Semi-auto rifle
+            </option>
+
+            <option value="RF"
+                {% if category == "RF" %}selected{% endif %}>
+                Bolt rifle
+            </option>
+
+            <option value="HG"
+                {% if category == "HG" %}selected{% endif %}>
+                Handgun (Pistol)
+            </option>
+
+            <option value="SG"
+                {% if category == "SG" %}selected{% endif %}>
+                Shotguns
+            </option>
+        </select>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <ul>
+        {% for weapon in weapons %}
+            <li>
+                <a href="{% url 'weapon-detail' weapon.pk %}" target=_blank>
+                    {{ weapon.name }}
+                </a>
+            </li>
+        {% empty %}
+            <li>No matching weapons found.</li>
+        {% endfor %}
+    </ul>
+
+    <p>
+        <a href="{% url 'index' %}">Back to Home</a>
+    </p>
+</body>
+</html>

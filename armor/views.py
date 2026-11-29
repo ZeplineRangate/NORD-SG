@@ -11,19 +11,8 @@ def index(request):
 
     armors = Armor.objects.all()
 
-    query = request.GET.get('q', '').strip()
-    category = request.GET.get('category', '').strip()
-    weapons = Weapon.objects.all()
-    if query:
-        weapons = weapons.filter(name__icontains=query)
-    if category:
-        weapons = weapons.filter(category=category)
-
     return render(request, 'armor/index.html', {
         'armors': armors,
-        'weapons': weapons,
-        'query': query,
-        'category': category,
     })
 
 
@@ -63,6 +52,24 @@ def compare_ammunition(request):
     return render(request, 'armor/ammunition_compare.html', {
         'ammo1': ammo1,
         'ammo2': ammo2
+    })
+
+def weapon_list(request):
+    query = request.GET.get('q', '').strip()
+    category = request.GET.get('category', '').strip()
+
+    weapons = Weapon.objects.all()
+
+    if query:
+        weapons = weapons.filter(name__icontains=query)
+
+    if category:
+        weapons = weapons.filter(category=category)
+
+    return render(request, 'armor/weapon_list.html', {
+        'weapons': weapons,
+        'query': query,
+        'category': category
     })
 
 

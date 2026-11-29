@@ -24,6 +24,8 @@ urlpatterns = [
         name='ammunition-detail'
     ),
 
+    path('weapon_list/', views.weapon_list, name='weapon-list'),
+
     path(
         'weapons/<int:pk>/',
         views.weapon_detail,
