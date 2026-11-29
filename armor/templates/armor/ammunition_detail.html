@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ ammunition.name }} | NORD-SG</title>
+</head>
+<body>
+    <h1>{{ ammunition.name }}</h1>
+
+    <h2>Ammunition Information</h2>
+
+    <p>Caliber: {{ ammunition.caliber }}
+    <p>Penetration: {{ ammunition.penetration }}</p>
+    <p>Damage: {{ ammunition.damage }} </p>
+    <p>Armor Damage: {{ ammunition.armorDamage|floatformat:0 }}% </p>
+    <p>Base Muzzle Velocity: {{ ammunition.muzzleV }}</p>
+
+    <h2>Description</h2>
+    <p>{{ ammunition.description }}</p>
+
+    <a href="{% url 'index' %}">Back to Home</a>
+</body>
+</html>

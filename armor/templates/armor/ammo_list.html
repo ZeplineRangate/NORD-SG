@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ammunition List | NORD-SG</title>
+</head>
+
+<body>
+    <h2>Ammunition Database</h2>
+
+    <ul>
+        {% for ammo in ammunitions %}
+            <li>
+                <a href="{% url 'ammunition-detail' ammo.pk %}" target = _blank>
+                    {{ ammo.name }}
+                </a>
+
+                <form method="post"
+                      action="{% url 'delete-ammunition' ammo.pk %}"
+                      style="display: inline;">
+                    {% csrf_token %}
+                    <button type="submit">Delete</button>
+                </form>
+            </li>
+        {% empty %}
+            <li>No ammunition records found.</li>
+        {% endfor %}
+
+    </ul>
+
+    <h2>Compare Ammunition</h2>
+
+    <form method="get" action="{% url 'ammunition-compare' %}">
+        <label for="ammo1">First Ammunition:</label>
+
+        <select name="ammo1" id="ammo1" required>
+            <option value="">Select ammunition</option>
+
+            {% for ammo in ammunitions %}
+                <option value="{{ ammo.pk }}">
+                    {{ ammo.name }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <label for="ammo2">Second Ammunition:</label>
+
+        <select name="ammo2" id="ammo2" required>
+            <option value="">Select ammunition</option>
+
+            {% for ammo in ammunitions %}
+                <option value="{{ ammo.pk }}">
+                    {{ ammo.name }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Compare</button>
+    </form>
+
+    <h2>Add New Ammunition</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Add Ammunition</button>
+    </form>
+</body>
+</html>

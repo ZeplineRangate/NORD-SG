@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ammunition Comparison | NORD-SG</title>
+</head>
+<body>
+    <h1>Ammunition Comparison</h1>
+
+    <table border="1">
+        <tr>
+            <th>Statistic</th>
+            <th>{{ ammo1.name }}</th>
+            <th>{{ ammo2.name }}</th>
+        </tr>
+
+        <tr>
+            <td>Caliber</td>
+            <td>{{ ammo1.caliber }}</td>
+            <td>{{ ammo2.caliber }}</td>
+        </tr>
+
+        <tr>
+            <td>Damage</td>
+            <td>{{ ammo1.damage }}</td>
+            <td>{{ ammo2.damage }}</td>
+        </tr>
+
+        <tr>
+            <td>Penetration</td>
+            <td>{{ ammo1.penetration }}</td>
+            <td>{{ ammo2.penetration }}</td>
+        </tr>
+
+        <tr>
+            <td>Armor Damage</td>
+            <td>{{ ammo1.armorDamage|floatformat:0 }}%</td>
+            <td>{{ ammo2.armorDamage|floatformat:0 }}%</td>
+        </tr>
+
+        <tr>
+            <td>Muzzle Velocity</td>
+            <td>{{ ammo1.muzzleV }} m/s</td>
+            <td>{{ ammo2.muzzleV }} m/s</td>
+        </tr>
+    </table>
+
+    <p>
+        <a href="{% url 'ammo-list' %}">
+            Back to Ammunition Database
+        </a>
+    </p>
+</body>
+</html>

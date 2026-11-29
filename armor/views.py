@@ -8,17 +8,8 @@ from .forms import AmmunitionForm
 
 
 def index(request):
-    if request.method == 'POST':
-        form = AmmunitionForm(request.POST)
-
-        if form.is_valid():
-            form.save()
-            return redirect('index')
-    else:
-        form = AmmunitionForm()
 
     armors = Armor.objects.all()
-    ammunitions = Ammunition.objects.all()
 
     query = request.GET.get('q', '').strip()
     category = request.GET.get('category', '').strip()
@@ -30,11 +21,9 @@ def index(request):
 
     return render(request, 'armor/index.html', {
         'armors': armors,
-        'ammunitions': ammunitions,
         'weapons': weapons,
         'query': query,
         'category': category,
-        'form': form
     })
 
 
@@ -42,7 +31,39 @@ def index(request):
 def delete_ammunition(request, pk):
     ammo = get_object_or_404(Ammunition, pk=pk)
     ammo.delete()
-    return redirect('index')
+    return redirect('ammo-list')
+
+def ammo_list(request):
+    if request.method == 'POST':
+        form = AmmunitionForm(request.POST)
+
+        if form.is_valid():
+            form.save()
+            return redirect('ammo-list')
+    else:
+        form = AmmunitionForm()
+
+    ammunitions = Ammunition.objects.all()
+
+    return render(request, 'armor/ammo_list.html', {
+        'ammunitions': ammunitions,
+        'form': form
+    })
+
+def compare_ammunition(request):
+    ammo1_id = request.GET.get('ammo1')
+    ammo2_id = request.GET.get('ammo2')
+
+    if not ammo1_id or not ammo2_id:
+        return redirect('ammo-list')
+
+    ammo1 = get_object_or_404(Ammunition, pk=ammo1_id)
+    ammo2 = get_object_or_404(Ammunition, pk=ammo2_id)
+
+    return render(request, 'armor/ammunition_compare.html', {
+        'ammo1': ammo1,
+        'ammo2': ammo2
+    })
 
 
 def weapon_detail(request, pk):
@@ -52,3 +73,9 @@ def weapon_detail(request, pk):
         'weapon': weapon
     })
 
+def ammunition_detail(request, pk):
+    ammunition = get_object_or_404(Ammunition, pk=pk)
+
+    return render(request, 'armor/ammunition_detail.html', {
+        'ammunition': ammunition
+    })

@@ -17,6 +17,8 @@ class Ammunition(models.Model):
     damage = models.IntegerField(default=0)
     armorDamage = models.FloatField(default=0)
     muzzleV = models.IntegerField(default=0)
+    description = models.TextField(blank=True)
+
 
     def __str__(self):
         return self.name

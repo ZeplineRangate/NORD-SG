@@ -11,5 +11,6 @@ class AmmunitionForm(forms.ModelForm):
             'penetration',
             'damage',
             'armorDamage',
-            'muzzleV'
+            'muzzleV',
+            'description'
         ]

@@ -22,40 +22,11 @@
         {% endfor %}
     </ul>
 
-    <h2>Ammunition Database</h2>
+    <h2>
+        <a href=" {%  url 'ammo-list' %} " target = _blank>Ammunition Database</a>
+    </h2>
 
-    <ul>
-        {% for ammo in ammunitions %}
-            <li>
-                {{ ammo.name }} -
-                Caliber: {{ ammo.caliber }} -
-                Penetration: {{ ammo.penetration }} -
-                Damage: {{ ammo.damage }} -
-                Armor Damage: {{ ammo.armorDamage }} -
-                Muzzle Velocity: {{ ammo.muzzleV }}
 
-                <form method="post"
-                      action="{% url 'delete-ammunition' ammo.pk %}"
-                      style="display: inline;">
-                    {% csrf_token %}
-                    <button type="submit">Delete</button>
-                </form>
-            </li>
-        {% empty %}
-            <li>No ammunition records found.</li>
-        {% endfor %}
-
-    </ul>
-
-    <h2>Add New Ammunition</h2>
-
-    <form method="post">
-        {% csrf_token %}
-
-        {{ form.as_p }}
-
-        <button type="submit">Add Ammunition</button>
-    </form>
 
     <h2>Weapon Database</h2>
 
