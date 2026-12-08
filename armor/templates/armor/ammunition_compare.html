@@ -1,10 +1,16 @@
 <!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Ammunition Comparison | NORD-SG</title>
+    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
+
 </head>
 <body>
+
+    {% include 'armor/navbar.html' %}
+
     <h1>Ammunition Comparison</h1>
 
     <table border="1">

@@ -1,10 +1,15 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Weapon Database - NORD-SG</title>
+    <title>Weapon Database | NORD-SG</title>
+    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
 </head>
 <body>
+
+    {% include 'armor/navbar.html' %}
+
     <h1>Weapon Database</h1>
 
     <form method="get" action="{% url 'weapon-list' %}">
@@ -62,6 +67,12 @@
             <li>
                 <a href="{% url 'weapon-detail' weapon.pk %}" target=_blank>
                     {{ weapon.name }}
+                    {% if perms.armor.delete_weapon %}
+                    <form method="POST" action="{% url 'delete-weapon' weapon.pk %}">
+                        {% csrf_token %}
+                        <button type="submit">Delete</button>
+                    </form>
+                    {% endif %}
                 </a>
             </li>
         {% empty %}
@@ -69,6 +80,19 @@
         {% endfor %}
     </ul>
 
+
+
+    <div>
+        {% if perms.armor.add_weapon %}
+            <h2>Add New Weapon</h2>
+
+            <form method="POST">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit">Add Weapon</button>
+            </form>
+        {% endif %}
+    </div>
     <p>
         <a href="{% url 'index' %}">Back to Home</a>
     </p>

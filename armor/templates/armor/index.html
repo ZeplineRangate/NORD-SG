@@ -1,32 +1,24 @@
-
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>NORD-SG</title>
+    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
 </head>
 <body>
+
+    {% include 'armor/navbar.html' %}
+
     <h1>Norvinsk District Survival Guide</h1>
 
-    <h2>Armor Database</h2>
-
-    <ul>
-        {% for armor in armors %}
-            <li>
-                {{ armor.name }} -
-                Class: {{ armor.armor_class }} -
-                Durability: {{ armor.durability }}
-            </li>
-        {% empty %}
-            <li>No armor records found.</li>
-        {% endfor %}
-    </ul>
+    <h2>
+        <a href="{% url 'armor-list' %}" target = _blank>Armor Database</a>
+    </h2>
 
     <h2>
         <a href="{% url 'ammo-list' %}" target = _blank>Ammunition Database</a>
     </h2>
-
-
 
     <h2>
         <a href="{% url 'weapon-list' %}" target = _blank>Weapon Database</a>

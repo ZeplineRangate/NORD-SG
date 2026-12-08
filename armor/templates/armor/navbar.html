@@ -1,10 +1,33 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% load static %}
+<link rel="stylesheet" href="{% static 'armor/navbar.css' %}">
 
-</body>
-</html>
+<nav class="navbar">
+    <a href="{% url 'index' %}">
+        <strong>NORD-SG</strong>
+    </a>
+
+    <div class="nav-links">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'armor-list' %}">Armor</a>
+        <a href="{% url 'ammo-list' %}">Ammunition</a>
+        <a href="{% url 'weapon-list' %}">Weapons</a>
+
+        {% if user.is_authenticated %}
+            <a href="{% url 'profile' %}">
+                {% if user.profile.nickname %}
+                    {{ user.profile.nickname }}
+                {% else %}
+                    {{ user.username }}
+                {% endif %}
+            </a>
+
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit">Logout</button>
+            </form>
+        {% else %}
+            <a href="{% url 'login' %}">Login</a>
+            <a href="{% url 'register' %}">Register</a>
+        {% endif %}
+    </div>
+</nav>

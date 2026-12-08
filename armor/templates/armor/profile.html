@@ -1,10 +1,95 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>My Profile - NORD-SG</title>
+
+    <link rel="stylesheet"
+          href="{% static 'armor/style.css' %}">
 </head>
+
 <body>
-$END$
+
+{% include 'armor/navbar.html' %}
+
+<main class="page-content">
+
+    <h1>My Profile</h1>
+
+    <h2>Account Information</h2>
+
+    <p>
+        <strong>Username:</strong>
+        {{ user.username }}
+    </p>
+
+    <p>
+        <strong>Nickname:</strong>
+        {{ profile.nickname|default:"Not set" }}
+    </p>
+
+    <h3>Edit Nickname</h3>
+
+    <form method="post" action="{% url 'profile' %}">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Save Nickname</button>
+    </form>
+
+    <p>
+        <strong>Role:</strong>
+        {{ role }}
+    </p>
+
+    <hr>
+
+    <h2>My Favorites</h2>
+
+    <h3>Armor</h3>
+    <ul>
+        {% for favorite in armor_favorites %}
+            <li>
+                <a href="{% url 'armor-detail' favorite.armor.pk %}">
+                    {{ favorite.armor.name }}
+                </a>
+            </li>
+        {% empty %}
+            <li>No favorite armor yet.</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Ammunition {{ ammunition_favorites.count }} </h3>
+    <ul>
+        {% for favorite in ammunition_favorites %}
+            <li>
+                <a href="{% url 'ammunition-detail' favorite.ammunition.pk %}">
+                    {{ favorite.ammunition.name }}
+                </a>
+            </li>
+        {% empty %}
+            <li>No favorite ammunition yet.</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Weapons</h3>
+    <ul>
+        {% for favorite in weapon_favorites %}
+            <li>
+                <a href="{% url 'weapon-detail' favorite.weapon.pk %}">
+                    {{ favorite.weapon.name }}
+                </a>
+            </li>
+        {% empty %}
+            <li>No favorite weapons yet.</li>
+        {% endfor %}
+    </ul>
+
+</main>
+
 </body>
 </html>
