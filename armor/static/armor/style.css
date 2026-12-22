@@ -4,7 +4,9 @@
     --accent:#f5e600;
     --line:#ffffff24;
     --muted:#c3dcd4;
-    --panel:#102e28eb;
+    --panel:#141a19;
+    --table-head:#0e1312;
+    --panel-hover:#202827;
     --mono:Consolas,"Courier New",monospace;
 }
 body {
@@ -13,9 +15,7 @@ body {
 
     color:#f2f2f0;
     font:16px/1.5 "Segoe UI",Arial,sans-serif;
-    background:linear-gradient(#ffffff04 1px,transparent 1px) center/56px 56px,
-        linear-gradient(90deg,#ffffff04 1px,transparent 1px) center/56px 56px,
-        radial-gradient(ellipse at top left,#17705d,#103e35 35%,transparent 75%) fixed,#081b18;
+    background:#000;
 }
 .page-frame { overflow-x:clip }
 main { width:min(92%,1320px); margin:auto; padding:clamp(36px,6vw,88px) 0 100px; overflow-wrap:anywhere }
@@ -52,7 +52,7 @@ input, select, textarea, main button, .action {
     display:inline-block;
     border:1px solid #ffffff39;
     border-radius:0;
-    background:#091f1a;
+    background:var(--panel);
     font:inherit;
     color:inherit;
     min-height:46px;
@@ -70,8 +70,8 @@ main button:hover, .action:hover { color:white }
 .search select { width:25% }
 .search button, .search a { flex:none; white-space:nowrap }
 .search a { padding:10px 0 10px 4px }
-.scroll th:first-child { position:sticky; left:0; background:#102e28; box-shadow:1px 0 var(--line) }
-.scroll thead th:first-child { background:#0b241e }
+.scroll th:first-child { position:sticky; left:0; background:var(--panel); box-shadow:1px 0 var(--line) }
+.scroll thead th:first-child { background:var(--table-head) }
 .scroll tbody th a { display:block; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#ffffff55 }
 .scroll tbody th a:hover { text-decoration-color:currentColor }
 .compare-form { align-items:flex-end }
@@ -107,9 +107,10 @@ article a { display:flex; flex-direction:column; flex:1 }
 .visual {
     display:grid;
     place-items:center;
-    background:linear-gradient(#ffffff07 1px,transparent 1px) center/24px 24px,
+    background:var(--image-wave, none),
+        linear-gradient(#ffffff07 1px,transparent 1px) center/24px 24px,
         linear-gradient(90deg,#ffffff07 1px,transparent 1px) center/24px 24px,
-        radial-gradient(ellipse,#195749,#0b2822);
+        radial-gradient(ellipse,#34423f,#19211f);
     min-height:178px;
     position:relative;
 }
@@ -151,8 +152,23 @@ th, td { padding:15px 18px; text-align:right; border-bottom:1px solid var(--line
 th:first-child { text-align:left }
 th { font-weight:500 }
 td { font-family:var(--mono) }
-thead { background:#0b241e }
-tbody tr:hover { background:#ffffff08 }
+thead { background:var(--table-head) }
+@property --row-radius {
+    syntax:"<length>";
+    inherits:true;
+    initial-value:0px;
+}
+tbody tr:hover > :is(th, td), article[data-record]:hover { background-color:var(--panel-hover) }
+tbody tr.row-wave:hover > :is(th, td), article[data-record].row-wave:hover {
+    background-color:var(--panel);
+    background-origin:border-box;
+    background-image:radial-gradient(circle at var(--row-x, 0px) var(--row-y, 0px),
+        var(--panel-hover) var(--row-radius), transparent calc(var(--row-radius) + 2px));
+}
+article.row-wave:hover .visual {
+    --image-wave:radial-gradient(circle at var(--row-x) var(--row-y),
+        #ffffff08 var(--row-radius), transparent calc(var(--row-radius) + 2px));
+}
 .comparison { table-layout:fixed }
 .comparison thead a { color:var(--accent); font-size:16px }
 .comparison b { font-size:12px }

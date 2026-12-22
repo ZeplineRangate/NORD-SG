@@ -2,7 +2,7 @@
 .navbar, .nav-links, .account { display:flex; align-items:center; gap:clamp(16px,2.4vw,44px) }
 .navbar {
     color:#f2f2f0;
-    background:#081713;
+    background:#101413;
     border-bottom:1px solid #ffffff24;
     min-height:64px;
     padding:0 4vw;

@@ -6,18 +6,16 @@ body {
     margin:0;
     font:14px Arial,sans-serif;
     color:#f2f2f0;
-    background:#081b18;
+    background:#000;
 }
 a { color:inherit; text-decoration:none }
 .hero {
     display:grid;
-    overflow-x:clip;
+    overflow:clip;
     grid-template-columns:63% 37%;
     position:relative;
     min-height:max(560px, calc(100svh - 64px));
-    background:linear-gradient(#ffffff05 1px,transparent 1px) center/56px 56px,
-        linear-gradient(90deg,#ffffff05 1px,transparent 1px) center/56px 56px,
-        radial-gradient(ellipse at 24% 25%,#17705d,#103e35 45%,#081b18 83%);
+    background:#000;
 }
 .viewer { position:relative }
 #stage { position:absolute; inset:0; display:grid; place-items:center; touch-action:pan-y; cursor:grab; overflow:hidden }

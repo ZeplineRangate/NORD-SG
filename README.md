@@ -1,8 +1,8 @@
-# Norvinsky Survival Guide (NORD-SG)
+# Norvinsk District Survival Guide (NORD-SG)
 
 A Django-based equipment database and comparison platform for Escape from Tarkov.
 
-Norvinsky Survival Guide helps players explore equipment specifications,
+Norvinsk District Survival Guide helps players explore equipment specifications,
 compare ammunition performance, and maintain personal collections of
 weapons, ammunition, and armor.
 
@@ -12,9 +12,13 @@ and permission-based equipment management.
 
 ## Preview
 
-![NORD-SG homepage with the HK 416A5 point cloud](docs/screenshots/home.png)
+Switch between the HK 416A5, Mosin and M4A1 point clouds on the homepage.
+
+[![NORD-SG homepage with the HK 416A5 point cloud](docs/screenshots/home.png)](docs/screenshots/home.png)
 
 ### Equipment and Favorites
+
+Weapons and ammunition are sorted by caliber. Choose 5, 10 or 20 items per page in any catalog.
 
 Select a screenshot to view it at full size.
 
@@ -26,7 +30,7 @@ Select a screenshot to view it at full size.
 
 ### Ammunition Comparison
 
-![M995 and M855 compared side by side](docs/screenshots/comparison.png)
+[![M995 and M855 compared side by side](docs/screenshots/comparison.png)](docs/screenshots/comparison.png)
 
 ## Features
 
