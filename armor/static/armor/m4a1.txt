@@ -1,0 +1,4 @@
+M4A1 Assault Rifle, uploaded by nisu
+https://opengameart.org/content/m4a1-assault-rifle
+Listed as CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+m4a1.bin is a surface point cloud sampled from the supplied FBX mesh.

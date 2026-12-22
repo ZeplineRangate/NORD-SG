@@ -1,0 +1,6 @@
+<dt>Category</dt><dd>{% include 'armor/armor_category.html' %}</dd>
+<dt>Protection class</dt><dd>{{ item.armor_class }}</dd>
+<dt>Durability</dt><dd>{{ item.durability }}</dd>
+<dt>Plate insertable</dt><dd>{{ item.plate|yesno:"Yes,No" }}</dd>
+<dt>Side plate insertable</dt><dd>{{ item.side_plate|yesno:"Yes,No" }}</dd>
+<dt>Protection area</dt><dd>{{ item.protection_area }}</dd>

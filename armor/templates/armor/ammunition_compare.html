@@ -1,60 +1,21 @@
-<!DOCTYPE html>
-{% load static %}
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Ammunition Comparison | NORD-SG</title>
-    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
-
-</head>
-<body>
-
-    {% include 'armor/navbar.html' %}
-
-    <h1>Ammunition Comparison</h1>
-
-    <table border="1">
-        <tr>
-            <th>Statistic</th>
-            <th>{{ ammo1.name }}</th>
-            <th>{{ ammo2.name }}</th>
-        </tr>
-
-        <tr>
-            <td>Caliber</td>
-            <td>{{ ammo1.caliber }}</td>
-            <td>{{ ammo2.caliber }}</td>
-        </tr>
-
-        <tr>
-            <td>Damage</td>
-            <td>{{ ammo1.damage }}</td>
-            <td>{{ ammo2.damage }}</td>
-        </tr>
-
-        <tr>
-            <td>Penetration</td>
-            <td>{{ ammo1.penetration }}</td>
-            <td>{{ ammo2.penetration }}</td>
-        </tr>
-
-        <tr>
-            <td>Armor Damage</td>
-            <td>{{ ammo1.armorDamage|floatformat:0 }}%</td>
-            <td>{{ ammo2.armorDamage|floatformat:0 }}%</td>
-        </tr>
-
-        <tr>
-            <td>Muzzle Velocity</td>
-            <td>{{ ammo1.muzzleV }} m/s</td>
-            <td>{{ ammo2.muzzleV }} m/s</td>
-        </tr>
-    </table>
-
-    <p>
-        <a href="{% url 'ammo-list' %}">
-            Back to Ammunition Database
-        </a>
-    </p>
-</body>
-</html>
+{% extends 'armor/base.html' %}
+{% block title %}Ammunition comparison{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'ammo-list' %}#compare">← Choose ammunition</a>
+<h1>Ammunition comparison</h1>
+<table class="comparison">
+    <thead><tr>
+        <th>Statistic</th>
+        <th><a href="{% url 'ammunition-detail' ammo1.pk %}">{{ ammo1.name }}</a></th>
+        <th><a href="{% url 'ammunition-detail' ammo2.pk %}">{{ ammo2.name }}</a></th>
+    </tr></thead>
+    <tbody>
+    <tr><th scope="row">Caliber</th><td>{{ ammo1.caliber }}</td><td>{{ ammo2.caliber }}</td></tr>
+    {% include 'armor/comparison_row.html' with label='Damage' left=ammo1.damage right=ammo2.damage unit='' %}
+    {% include 'armor/comparison_row.html' with label='Penetration' left=ammo1.penetration right=ammo2.penetration unit='' %}
+    {% include 'armor/comparison_row.html' with label='Armor damage' left=ammo1.armorDamage right=ammo2.armorDamage unit='%' %}
+    {% include 'armor/comparison_row.html' with label='Muzzle velocity' left=ammo1.muzzleV right=ammo2.muzzleV unit=' m/s' %}
+    </tbody>
+</table>
+<p>▲ marks the higher value. Equal values are unmarked.</p>
+{% endblock %}

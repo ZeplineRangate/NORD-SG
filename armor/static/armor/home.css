@@ -1,0 +1,113 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body {
+    --accent:#f5e600;
+    --line:#ffffff29;
+    margin:0;
+    font:14px Arial,sans-serif;
+    color:#f2f2f0;
+    background:#081b18;
+}
+a { color:inherit; text-decoration:none }
+.hero {
+    display:grid;
+    overflow-x:clip;
+    grid-template-columns:63% 37%;
+    position:relative;
+    min-height:max(560px, calc(100svh - 64px));
+    background:linear-gradient(#ffffff05 1px,transparent 1px) center/56px 56px,
+        linear-gradient(90deg,#ffffff05 1px,transparent 1px) center/56px 56px,
+        radial-gradient(ellipse at 24% 25%,#17705d,#103e35 45%,#081b18 83%);
+}
+.viewer { position:relative }
+#stage { position:absolute; inset:0; display:grid; place-items:center; touch-action:pan-y; cursor:grab; overflow:hidden }
+#stage:active { cursor:grabbing }
+canvas { position:absolute; width:100%; height:100%; pointer-events:none }
+.dial {
+    position:absolute;
+    width:min(80%,72svh);
+    aspect-ratio:1;
+    border:1px solid var(--line);
+    border-radius:50%;
+    background:radial-gradient(circle,transparent 58%,#ffffff17 58.2%,transparent 58.5%);
+}
+.dial::before, .dial::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:50%;
+    background:repeating-conic-gradient(#bde9db88 0 .22deg,transparent .22deg 2deg);
+    mask:radial-gradient(closest-side,transparent 97%,black 97%);
+}
+.dial::after {
+    background:repeating-conic-gradient(#e0f7f0b3 0 .32deg,transparent .32deg 15deg);
+    mask:radial-gradient(closest-side,transparent 94%,black 94%);
+}
+@keyframes dial-turn {
+    to { transform:rotate(-1turn) }
+}
+@media (prefers-reduced-motion:no-preference) {
+    .dial::before, .dial::after { animation:dial-turn 60s linear infinite }
+}
+.dial i { position:absolute; z-index:1; left:50%; top:-5px; width:3px; height:7%; background:var(--accent) }
+.intro { position:relative; align-self:center; margin-right:3vw; min-width:0 }
+.hero::after, .intro::before {
+    content:"";
+    position:absolute;
+    pointer-events:none;
+    background:rgb(255 255 255 / 65%);
+}
+.hero::after { inset-block:0; left:61%; width:1px }
+.intro::before { inset-inline:-100vw; top:clamp(-24px,-1.4vw,-16px); height:1px }
+@keyframes intro-enter {
+    from { transform:translateX(clamp(64px, 10vw, 180px)); opacity:0 }
+    to { transform:translateX(0); opacity:1 }
+}
+@media (prefers-reduced-motion:no-preference) {
+    .intro h1, .intro p { animation:intro-enter 820ms cubic-bezier(.2,.75,.25,1) both }
+    .intro p { animation-delay:280ms }
+}
+small, #model, output, #status { font:12px/1.5 Consolas,monospace; letter-spacing:.12em; text-transform:uppercase }
+small::before, #model:not(:empty)::before { content:""; display:inline-block; background:var(--accent); width:7px; height:7px; margin-right:12px }
+h1 { font:300 3.85vw/1 "Segoe UI",Arial,sans-serif; letter-spacing:-.045em; margin:26px 0 }
+p { color:#c2d9d1; font-size:clamp(16px,1.2vw,21px); line-height:1.6; max-width:24em }
+.actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:36px }
+.actions a, #database a { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:14px; border:1px solid #ffffff45 }
+.actions a { border-color:var(--button-outline) }
+.actions a:first-child { background:var(--button); color:white; border-color:var(--button) }
+.hero button:hover, #database a:hover, .actions a:hover { color:white; border-color:var(--button-outline) }
+.actions span { font-size:18px }
+.tools, .switch, #model { position:absolute; bottom:32px; display:flex; align-items:center; gap:8px }
+.tools { left:4vw }
+#model { pointer-events:none; left:50%; transform:translateX(-50%); height:40px; white-space:nowrap }
+.switch { right:4vw; gap:18px }
+button { display:grid; place-items:center; border:1px solid #8fc4ff80; background:#071e1999; color:inherit; font-size:20px; height:40px; min-width:40px; cursor:pointer }
+button svg { width:20px; fill:none; stroke:currentColor; stroke-width:1.6 }
+#play { font-size:14px }
+#explode[aria-pressed=true] { border-color:var(--button-outline); color:white; background:var(--button) }
+:focus-visible { outline:2px solid white; outline-offset:4px }
+#database { padding:64px 5vw 12vh; border-top:1px solid var(--line) }
+#database div { margin-top:24px; display:grid; grid-template-columns:repeat(3,1fr); gap:16px }
+#database a { padding:32px; font-size:clamp(20px,2vw,36px) }
+#database a:hover span { color:inherit }
+@media(max-width:850px) {
+    .hero { display:block; min-height:calc(100svh - 90px); padding-bottom:40px }
+    .viewer { height:clamp(310px,48svh,530px) }
+    #stage { bottom:46px }
+    .dial { width:min(72vw,36svh,430px) }
+    #model { top:12px; bottom:auto; left:5vw; transform:none; font-size:10px; height:auto }
+    .tools, .switch { bottom:4px }
+    .switch { top:calc(clamp(310px,48svh,530px) - 44px); bottom:auto; gap:8px }
+    .hero::after { display:none }
+    .intro::before { top:-12px }
+    .intro { margin:26px 5vw 0 }
+    h1 { font-size:min(10.2vw,66px); margin:12px 0 }
+    p { margin:12px 0 }
+    .actions { margin-top:20px }
+    .actions a { flex:auto; padding:12px 10px; font-size:13px; gap:6px }
+    #database div { grid-template-columns:1fr }
+}
+@media(max-width:360px) {
+    button { min-width:34px }
+    .switch, .tools { gap:4px }
+}

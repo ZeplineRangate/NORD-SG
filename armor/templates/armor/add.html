@@ -1,0 +1,8 @@
+<details class="panel" {% if form.errors %}open{% endif %}>
+    <summary>Add {{ kind }}</summary>
+    <form class="edit" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button>Add {{ kind }}</button>
+    </form>
+</details>

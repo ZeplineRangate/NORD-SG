@@ -1,100 +1,40 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Weapon Database | NORD-SG</title>
-    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
-</head>
-<body>
-
-    {% include 'armor/navbar.html' %}
-
-    <h1>Weapon Database</h1>
-
-    <form method="get" action="{% url 'weapon-list' %}">
-        <input
-            type="text"
-            name="q"
-            placeholder="Search weapons..."
-            value="{{ query }}"
-        >
-
-        <select name="category">
-            <option value="">All Categories</option>
-
-            <option value="AR"
-                {% if category == "AR" %}selected{% endif %}>
-                Assault Rifle
-            </option>
-
-            <option value="MG"
-                {% if category == "MG" %}selected{% endif %}>
-                Machinegun
-            </option>
-
-            <option value="SMG"
-                {% if category == "SMG" %}selected{% endif %}>
-                Submachine gun
-            </option>
-
-            <option value="SAR"
-                {% if category == "SAR" %}selected{% endif %}>
-                Semi-auto rifle
-            </option>
-
-            <option value="RF"
-                {% if category == "RF" %}selected{% endif %}>
-                Bolt rifle
-            </option>
-
-            <option value="HG"
-                {% if category == "HG" %}selected{% endif %}>
-                Handgun (Pistol)
-            </option>
-
-            <option value="SG"
-                {% if category == "SG" %}selected{% endif %}>
-                Shotguns
-            </option>
-        </select>
-
-        <button type="submit">Search</button>
-    </form>
-
-    <ul>
-        {% for weapon in weapons %}
-            <li>
-                <a href="{% url 'weapon-detail' weapon.pk %}" target=_blank>
-                    {{ weapon.name }}
-                    {% if perms.armor.delete_weapon %}
-                    <form method="POST" action="{% url 'delete-weapon' weapon.pk %}">
-                        {% csrf_token %}
-                        <button type="submit">Delete</button>
-                    </form>
-                    {% endif %}
-                </a>
-            </li>
-        {% empty %}
-            <li>No matching weapons found.</li>
-        {% endfor %}
-    </ul>
-
-
-
-    <div>
-        {% if perms.armor.add_weapon %}
-            <h2>Add New Weapon</h2>
-
-            <form method="POST">
-                {% csrf_token %}
-                {{ form.as_p }}
-                <button type="submit">Add Weapon</button>
-            </form>
-        {% endif %}
-    </div>
-    <p>
-        <a href="{% url 'index' %}">Back to Home</a>
-    </p>
-</body>
-</html>
+{% extends 'armor/catalog.html' %}
+{% block title %}Weapons{% endblock %}
+{% block categories %}
+<select name="category" aria-label="Category">
+    <option value="">All categories</option>
+    <option value="AR" {% if category == 'AR' %}selected{% endif %}>Assault rifle</option>
+    <option value="MG" {% if category == 'MG' %}selected{% endif %}>Machine gun</option>
+    <option value="SMG" {% if category == 'SMG' %}selected{% endif %}>Submachine gun</option>
+    <option value="SAR" {% if category == 'SAR' %}selected{% endif %}>Semi-auto rifle</option>
+    <option value="RF" {% if category == 'RF' %}selected{% endif %}>Bolt-action rifle</option>
+    <option value="HG" {% if category == 'HG' %}selected{% endif %}>Handgun</option>
+    <option value="SG" {% if category == 'SG' %}selected{% endif %}>Shotgun</option>
+</select>
+{% endblock %}
+{% block records %}
+<div class="rows">
+{% for item in weapons|dictsort:"caliber" %}
+    <article data-record>
+        <a href="{% url 'weapon-detail' item.pk %}">
+            <div class="visual weapon" aria-hidden="true">{% include 'armor/equipment_image.html' with item=item art='weapon' thumbnail=True only %}</div>
+            <div class="identity">
+                <small>{% include 'armor/weapon_category.html' %}</small>
+                <h2>{{ item.name }}</h2>
+            </div>
+            <div class="stats">
+                <span>Caliber <b>{{ item.caliber }}</b></span>
+                <span>Rate <b>{{ item.fire_rate }} RPM</b></span>
+                <span>Ergonomics <b>{{ item.ergonomics|floatformat:"-1" }}</b></span>
+            </div>
+        </a>
+        {% if perms.armor.delete_weapon %}{% include 'armor/delete.html' with route='delete-weapon' %}{% endif %}
+    </article>
+{% empty %}
+    <p>No matching weapons.</p>
+{% endfor %}
+</div>
+{% endblock %}
+{% block add %}
+{% if perms.armor.add_weapon %}{% include 'armor/add.html' with kind='Weapon' %}{% endif %}
+{% endblock %}

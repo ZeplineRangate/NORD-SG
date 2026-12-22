@@ -1,0 +1,30 @@
+{% extends 'armor/base.html' %}
+{% load static %}
+{% block content %}
+<span class="eyebrow">Equipment database</span>
+<header class="heading">
+    <h1>{% block title %}{% endblock %}</h1>
+    {% block shortcut %}{% endblock %}
+</header>
+<form id="catalog-search" class="search" method="get">
+    <input type="search" name="q" value="{{ query }}" aria-label="Search equipment" placeholder="{% block placeholder %}Search by name{% endblock %}">
+    {% block categories %}{% endblock %}
+    <button>Search</button>
+    {% if query or category or selected_category %}<a href="{{ request.path }}">Clear</a>{% endif %}
+</form>
+<nav class="pager" aria-label="Results" hidden>
+    <label>Per page
+        <select name="per_page" form="catalog-search">
+            <option>5</option>
+            <option selected>10</option>
+            <option>20</option>
+        </select>
+    </label>
+    <output aria-live="polite"></output>
+    <button type="button" aria-label="Previous page" data-step="-1">←</button>
+    <button type="button" aria-label="Next page" data-step="1">→</button>
+</nav>
+<script type="module" src="{% static 'armor/catalog.mjs' %}"></script>
+{% block records %}{% endblock %}
+{% block add %}{% endblock %}
+{% endblock %}

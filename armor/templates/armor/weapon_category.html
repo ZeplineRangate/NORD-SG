@@ -1,0 +1,8 @@
+{% if item.category == 'AR' %}Assault rifle
+{% elif item.category == 'MG' %}Machine gun
+{% elif item.category == 'SMG' %}Submachine gun
+{% elif item.category == 'SAR' %}Semi-auto rifle
+{% elif item.category == 'RF' %}Bolt-action rifle
+{% elif item.category == 'HG' %}Handgun
+{% elif item.category == 'SG' %}Shotgun
+{% else %}{{ item.category }}{% endif %}

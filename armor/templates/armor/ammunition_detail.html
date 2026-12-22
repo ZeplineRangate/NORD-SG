@@ -1,50 +1,5 @@
-<!DOCTYPE html>
-{% load static %}
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>{{ ammunition.name }} | NORD-SG</title>
-    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
-</head>
-<body>
-
-    {% include 'armor/navbar.html' %}
-
-    <h1>{{ ammunition.name }}</h1>
-
-    <h2>Ammunition Information</h2>
-
-    <p>Caliber: {{ ammunition.caliber }}
-    <p>Penetration: {{ ammunition.penetration }}</p>
-    <p>Damage: {{ ammunition.damage }} </p>
-    <p>Armor Damage: {{ ammunition.armorDamage|floatformat:0 }}% </p>
-    <p>Base Muzzle Velocity: {{ ammunition.muzzleV }}m/s</p>
-
-    <h2>Description</h2>
-    <p>{{ ammunition.description }}</p>
-
-    <div>
-        {% if user.is_authenticated %}
-            <form method="post"
-                  action="{% url 'toggle-ammunition-favorite' ammunition.pk %}">
-                {% csrf_token %}
-
-                <button type="submit">
-                    {% if is_favorited %}
-                        ♥ Remove from Favorites
-                    {% else %}
-                        ♡ Add to Favorites
-                    {% endif %}
-                </button>
-            </form>
-        {% else %}
-            <a href="{% url 'login' %}?next={{ request.path|urlencode }}">
-                Login to add favorites
-            </a>
-        {% endif %}
-    </div>
-
-
-    <a href="{% url 'ammo-list' %}">Back to Ammunition Database</a>
-</body>
-</html>
+{% extends 'armor/base.html' %}
+{% block title %}{{ ammunition.name }}{% endblock %}
+{% block content %}
+    {% include 'armor/detail.html' with item=ammunition section='Ammunition' art='ammunition' list_route='ammo-list' toggle_route='toggle-ammunition-favorite' specs='armor/ammunition_specs.html' %}
+{% endblock %}

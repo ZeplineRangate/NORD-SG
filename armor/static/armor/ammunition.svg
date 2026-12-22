@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="#123d34" stroke="#b9ded3" stroke-width="1.5" stroke-linejoin="round">
+<defs><g id="round">
+<path d="M-14 135V60l6-14V33h16v13l6 14v75h-4v5h4v5h-28v-5h4v-5Z"/>
+<path d="M-8 33Q-7 18 0 3Q7 18 8 33Z" stroke="#f5e600"/>
+<path d="M-14 61h28m-28 72h28m-28 7h28M-8 67v60M-8 45H8"/></g></defs>
+<use href="#round" x="80"/><use href="#round" x="39" opacity=".5"/><use href="#round" x="121" opacity=".5"/>
+</svg>

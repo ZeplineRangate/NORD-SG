@@ -1,28 +1,54 @@
+:root { --button:#103975; --button-wash:rgb(135 206 255 / 32%); --button-outline:#8fc4ff }
+.navbar, .nav-links, .account { display:flex; align-items:center; gap:clamp(16px,2.4vw,44px) }
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 30px;
-    background-color: #222;
-    color: white;
+    color:#f2f2f0;
+    background:#081713;
+    border-bottom:1px solid #ffffff24;
+    min-height:64px;
+    padding:0 4vw;
+    font:14px Arial,sans-serif;
+    justify-content:space-between;
+}
+.navbar a { color:inherit; text-decoration:none }
+.brand { font-size:17px; letter-spacing:.09em; white-space:nowrap }
+.brand::before { content:""; display:inline-block; width:7px; height:14px; background:#f5e600; margin-right:9px; transform:skew(-16deg) }
+.navbar [aria-current], .navbar a:hover { color:#f5e600 }
+.nav-links a { padding:22px 0 20px; border-bottom:2px solid transparent }
+.nav-links [aria-current] { border-color:#f5e600 }
+.account a { max-width:16vw; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+.navbar button:hover { color:var(--button-outline) }
+.navbar form { margin:0 }
+.navbar button { font:inherit; background:none; color:inherit; border:0; padding:0; min-height:36px; cursor:pointer }
+@media(max-width:780px) {
+    .navbar { flex-wrap:wrap; gap:0; padding-top:10px; font-size:13px }
+    .account { min-height:32px }
+    .account a { max-width:30vw }
+    .nav-links { order:3; width:100%; justify-content:space-between; gap:4px }
+    .nav-links a { padding:12px 0 }
 }
 
-.navbar a {
-    color: white;
-    text-decoration: none;
+/* The curved ends extend beyond the button when the fill is complete. */
+:is(main button, .actions a, .action, #database a):not(.delete button) {
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
 }
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 15px;
+:is(main button, .actions a, .action, #database a):not(.delete button)::before {
+    content:"";
+    position:absolute;
+    --wash-curve:6px;
+    inset:0 calc(-1 * var(--wash-curve));
+    border-radius:var(--wash-curve) / 50%;
+    z-index:-1;
+    pointer-events:none;
+    background:var(--button-wash);
+    transform:translateX(var(--wash-exit, -100%));
+    transition:transform 360ms cubic-bezier(.22,.65,.35,1);
 }
-
-.nav-links form {
-    margin: 0;
+:is(main button, .actions a, .action, #database a):not(.delete button):is(:hover,:focus-visible)::before {
+    transform:translateX(0);
 }
-
-.nav-links button {
-    cursor: pointer;
+.wash-reset::before { transition:none !important }
+@media (prefers-reduced-motion:reduce) {
+    :is(main button, .actions a, .action, #database a)::before { transition:none }
 }
-

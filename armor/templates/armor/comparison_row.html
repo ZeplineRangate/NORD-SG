@@ -1,0 +1,5 @@
+<tr>
+    <th scope="row">{{ label }}</th>
+    <td>{% if left > right %}<b aria-label="Higher">▲</b> {% endif %}{{ left }}{{ unit }}</td>
+    <td>{% if right > left %}<b aria-label="Higher">▲</b> {% endif %}{{ right }}{{ unit }}</td>
+</tr>

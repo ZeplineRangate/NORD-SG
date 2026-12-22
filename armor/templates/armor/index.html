@@ -1,31 +1,56 @@
 {% load static %}
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>NORD-SG</title>
-    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="{% static 'armor/mark.svg' %}" type="image/svg+xml">
+    <title>Norvinsk District Survival Guide · NORD-SG</title>
+    <link rel="stylesheet" href="{% static 'armor/navbar.css' %}">
+    <link rel="stylesheet" href="{% static 'armor/home.css' %}">
+    <script type="module" src="{% static 'armor/home.mjs' %}"></script>
+    <script type="module" src="{% static 'armor/buttons.mjs' %}"></script>
 </head>
 <body>
-
-    {% include 'armor/navbar.html' %}
-
-    <h1>Norvinsk District Survival Guide</h1>
-
-    <h2>
-        <a href="{% url 'armor-list' %}" target = _blank>Armor Database</a>
-    </h2>
-
-    <h2>
-        <a href="{% url 'ammo-list' %}" target = _blank>Ammunition Database</a>
-    </h2>
-
-    <h2>
-        <a href="{% url 'weapon-list' %}" target = _blank>Weapon Database</a>
-    </h2>
-
-
-
-
+{% include 'armor/navbar.html' %}
+<main>
+    <section class="hero">
+        <div class="viewer">
+            <div id="stage" data-hk="{% static 'armor/hk416.bin' %}" data-m4="{% static 'armor/m4a1.bin' %}" data-mosin="{% static 'armor/mosin.bin' %}">
+                <div class="dial" aria-hidden="true"><i></i></div>
+                <canvas id="flat" aria-hidden="true"></canvas>
+                <span id="status" role="status">Loading model…</span>
+            </div>
+            <div class="tools" hidden>
+                <button id="explode"><svg viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></button>
+                <button id="play"></button>
+                <button id="reset" title="Reset view" aria-label="Reset view">↺</button>
+            </div>
+            <span id="model" aria-live="polite"></span>
+        </div>
+        <div class="intro">
+            <small>Equipment archive</small>
+            <h1>NORVINSK DISTRICT<br>SURVIVAL GUIDE</h1>
+            <p>An equipment database and comparison tool for Escape from Tarkov.</p>
+            <div class="actions">
+                <a href="#database">Explore Database <span>↓</span></a>
+                <a href="{% url 'ammo-list' %}#compare">Compare Equipment <span>↗</span></a>
+            </div>
+        </div>
+        <div class="switch" hidden>
+            <button id="prev" aria-label="Previous model">←</button>
+            <output id="count"></output>
+            <button id="next" aria-label="Next model">→</button>
+        </div>
+    </section>
+    <section id="database">
+        <small>Equipment database</small>
+        <div>
+            <a href="{% url 'armor-list' %}">Armor <span>↗</span></a>
+            <a href="{% url 'ammo-list' %}">Ammunition <span>↗</span></a>
+            <a href="{% url 'weapon-list' %}">Weapons <span>↗</span></a>
+        </div>
+    </section>
+</main>
 </body>
 </html>

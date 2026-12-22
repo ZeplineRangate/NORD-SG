@@ -72,7 +72,7 @@
     "model": "armor.ammunition",
     "pk": 7,
     "fields": {
-        "name": "7N39 Igolnik",
+        "name": "7N39 PPBS gs",
         "caliber": "5.45x39mm",
         "penetration": 62,
         "damage": 37,
@@ -105,6 +105,721 @@
         "armorDamage": 35.0,
         "muzzleV": 385,
         "description": "US Military 9mm ammunition is some of the most reliable ammunition available in the market, great for target shooting, plinking and practice. Loaded with M882 124-grain full metal jacket bullets rated at 1140 fps, this cartridge is considered +P (but slightly less than +P+) ammo. These increased pressure cartridges travel farther and penetrate better than standard 9mm rounds."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 11,
+    "fields": {
+        "name": "M995",
+        "caliber": "5.56x45mm",
+        "penetration": 53,
+        "damage": 42,
+        "armorDamage": 52.0,
+        "muzzleV": 1013,
+        "description": "A 5.56x45mm NATO M995 cartridge with a 3.4 gram armor-piercing bullet with a tungsten carbide penetrator over an aluminum base with a copper jacket, in a brass case. This cartridge was designed during the 1990s to provide United States Army personnel with capabilities to pierce light covers and light vehicles, as well as basic and intermediate ballistic body protections, in addition to providing outstanding results against some specialized protection models. However, due to its design, it has a significant bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 12,
+    "fields": {
+        "name": "M855",
+        "caliber": "5.56x45mm",
+        "penetration": 31,
+        "damage": 54,
+        "armorDamage": 37.0,
+        "muzzleV": 922,
+        "description": "A 5.56x45mm NATO M855 cartridge with a 4 gram bullet with a steel penetrator tip over a lead core with a copper jacket in a brass case. This cartridge was designed in the 1980s as the equivalent to the FN SS109 cartridge for the 5.56x45mm NATO caliber armament used by the United States Army. Thanks to its design, the bullet in this cartridge is capable of piercing through basic ballistic protection equipment, as well as certain intermediate protection equipment, however, it has a high probability of rebound on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 13,
+    "fields": {
+        "name": "M856A1",
+        "caliber": "5.56x45mm",
+        "penetration": 38,
+        "damage": 52,
+        "armorDamage": 44.0,
+        "muzzleV": 940,
+        "description": "A 5.56x45mm NATO M856A1 cartridge with a 3.6 gram copper alloy core tracer bullet with a copper jacket, in a brass case; intended for target designation and fire adjustment in battle (Trace color: Red). This cartridge was designed to provide tracing capabilities when used in conjunction with the 5.56x45mm NATO M855A1 cartridge and have a similar ballistic performance, being able to pierce basic body ballistic protections, as well as providing excellent results against intermediate models, however, it has a high probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 14,
+    "fields": {
+        "name": "5.56x45mm FMJ",
+        "caliber": "5.56x45mm",
+        "penetration": 23,
+        "damage": 57,
+        "armorDamage": 33.0,
+        "muzzleV": 957,
+        "description": "A .223 Remington (5.56x45mm) FMJ cartridge with a 3.6 gram lead core bullet with a bimetallic jacket in a steel case; intended for hunting, home defense, and target practice. Despite its rudimentary design and not having the full energy of an intermediate cartridge, the bullet is capable of pierce through basic ballistic body protections."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 15,
+    "fields": {
+        "name": "SSA AP",
+        "caliber": "5.56x45mm",
+        "penetration": 57,
+        "damage": 38,
+        "armorDamage": 58.0,
+        "muzzleV": 1013,
+        "description": "A 5.56x45mm NATO SSA AP cartridge with a two-part armor-piercing projectile, the bullet consists of a sabot and a tungsten carbide penetrator body, in a brass case. This bullet was designed to surpass the one used in the 5.56x45mm NATO M995 cartridge in regard to its penetration capabilities, thanks to its muzzle velocity and peculiar design, it is capable of pierce basic and intermediate ballistic body protections, in addition to providing outstanding results against some modern specialized protection models, however, due to its design, it has a high bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 16,
+    "fields": {
+        "name": "7N6 PS gs",
+        "caliber": "5.45x39mm",
+        "penetration": 28,
+        "damage": 56,
+        "armorDamage": 40.0,
+        "muzzleV": 890,
+        "description": "A 5.45x39mm PS gs (GRAU Index - 7N6) cartridge with a 3.4 gram steel core bullet with lead cladding on the tip and a bimetallic jacket, in a steel case. The PS cartridge (Púlya so Stal'ným serdéchnikom - \"Bullet with a Steel Core\") was introduced into service in 1974 alongside with Soviet 5.45x39mm caliber weaponry, providing the Soviet Army with capabilities to pierce basic ballistic body protections, however, due to its design, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 17,
+    "fields": {
+        "name": "7N10 PP gs",
+        "caliber": "5.45x39mm",
+        "penetration": 34,
+        "damage": 51,
+        "armorDamage": 42.0,
+        "muzzleV": 886,
+        "description": "A 5.45x39mm PP gs (GRAU Index - 7N10) cartridge with a 3.5 gram bullet with a heat-strengthened steel core with lead cladding on the tip and bimetallic jacket, in a steel case. The PP bullet (Povýshennoy Probiváyemosti; \"Increased penetration\") was designed in the 1990s as an upgraded version of the one used in the 5.45x39mm PS gs cartridge, as a longer and narrower tempered steel core was chosen, allowing it to pierce through basic ballistic body protections as well as some intermediate models, however, due to its design, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 18,
+    "fields": {
+        "name": "7N22 BP gs",
+        "caliber": "5.45x39mm",
+        "penetration": 45,
+        "damage": 48,
+        "armorDamage": 46.0,
+        "muzzleV": 890,
+        "description": "A 5.45x39mm BP gs (GRAU Index - 7N22) cartridge with a 3.7 gram armor-piercing bullet with a hardened carbon steel core with lead cladding on the tip and bimetallic jacket, in a steel case. This BP bullet (Broneboynaya Pulya; \"Armor-piercing Bullet\") was developed by TsNIITOCHMASH in 1998 based on the 5.45x39mm PP gs cartridge to improve its design and penetration capabilities, resulting in an improvement at piercing some intermediate models of body ballistic protection, however, due to its design, it has a significant bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 19,
+    "fields": {
+        "name": "7N24 BS gs",
+        "caliber": "5.45x39mm",
+        "penetration": 54,
+        "damage": 45,
+        "armorDamage": 57.0,
+        "muzzleV": 830,
+        "description": "A 5.45x39mm BS gs (GRAU Index - 7N24) cartridge with a 4.1 gram armor-piercing bullet with a pointed tungsten carbide core over a lead base with a bimetallic jacket, in a steel case. This BS bullet (Broneboynyy Serdechnik - \"Armor-piercing Core\") was developed by TsNIITochMash in 1998 to greatly increase the penetration capabilities of Russian 5.45x39mm caliber weapons, by being able to pierce basic and intermediate ballistic body protections in addition to provide outstanding results against some specialized protection models, despite having a relatively low muzzle velocity compared to other cartridges. However, due to its design, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 20,
+    "fields": {
+        "name": "7BT4 BT gs",
+        "caliber": "5.45x39mm",
+        "penetration": 37,
+        "damage": 54,
+        "armorDamage": 44.0,
+        "muzzleV": 880,
+        "description": "A 5.45x39mm BT gs (GRAU Index - 7BT4) cartridge with a 3.1 gram armor-piercing tracer bullet with a heat-strengthened steel core with a bimetallic jacket, in a steel case; intended for target designation and fire adjustment in battle (Trace color: Red). This BT bullet (Bronebóynaya Trassíruyushchaya - \"Armor-piercing Tracer\") is an improved version of the used in the 5.45x39 mm T gs cartridge (GRAU Index - 7T3), since the lead core was replaced by one of heat-strengthened steel, providing automatic firearms with penetration capabilities against basic ballistic body protections as well as excellent results against intermediate models, however, due to its design, it has a significant bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 21,
+    "fields": {
+        "name": "AP 6.3",
+        "caliber": "9x19mm",
+        "penetration": 30,
+        "damage": 52,
+        "armorDamage": 48.0,
+        "muzzleV": 392,
+        "description": "A 9x19mm Parabellum AP 6.3 cartridge with a two-part controlled fragmenting projectile, an armor-piercing bullet that features a brass sabot and a hardened steel penetrator of 6.3mm. Thanks to the design of this AP bullet (Armor-Piercing) and despite having an average muzzle velocity relative to other cartridges of the same caliber, it has capabilities of piercing basic ballistic body protection along with some intermediate models."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 22,
+    "fields": {
+        "name": "7N31 PBP gzh",
+        "caliber": "9x19mm",
+        "penetration": 39,
+        "damage": 44,
+        "armorDamage": 55.0,
+        "muzzleV": 560,
+        "description": "A 9x19mm Parabellum PBP gzh (GRAU Index - 7N31) cartridge with a 4.1 gram armor-piercing bullet with a hardened carbon steel core with a cylindrical aluminum cladding and bimetallic semi-jacket in a bimetallic case. This bullet design is based on experiences with various armor-piercing pistol cartridges in the late 1990s, aimed to neutralize hostile personnel equipped with basic and intermediate ballistic body protection, in addition to being capable of piercing light covers, and having an outstanding muzzle velocity."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 23,
+    "fields": {
+        "name": "7N21 Pst gzh",
+        "caliber": "9x19mm",
+        "penetration": 20,
+        "damage": 54,
+        "armorDamage": 33.0,
+        "muzzleV": 457,
+        "description": "A 9x19mm Parabellum Pst gzh (RG057, GRAU Index - 7N21) cartridge with a 5.4 gram heat-strengthened steel core bullet with two-layer semi-jacket, a polyethylene interior and a bimetallic exterior, in a bimetallic case. This modified PS cartridge (Púlya Stal'náya - \"Steel Bullet\") was developed by TsNIITochMash in the early 1990s based on the 9x21mm PS gzh \"SP10\" cartridge to increase the penetration capabilities of Russian 9x19mm weapons against basic ballistic protections from up to 50 meters, in addition to providing better muzzle velocity."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 24,
+    "fields": {
+        "name": "TC AP",
+        "caliber": "7.62x54mmR",
+        "penetration": 66,
+        "damage": 98,
+        "armorDamage": 94.0,
+        "muzzleV": 984,
+        "description": "A high-power armor-piercing precision cartridge designed for sniper rifles."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 25,
+    "fields": {
+        "name": "Ball 11 LR",
+        "caliber": "7.62x51mm",
+        "penetration": 63,
+        "damage": 95,
+        "armorDamage": 88.0,
+        "muzzleV": 805,
+        "description": "A high precision full metal jacket military cartridge designed for marksman rifles, machine guns, and sniper rifles."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 26,
+    "fields": {
+        "name": "57-N-231 PS gzh",
+        "caliber": "7.62x39mm",
+        "penetration": 35,
+        "damage": 61,
+        "armorDamage": 52.0,
+        "muzzleV": 717,
+        "description": "A 7.62x39mm PS gzh (GAU Index - 57-N-231) cartridge with a 7.9 gram bullet with a heat-strengthened steel core with lead cladding on the tip and a bimetallic jacket, in a bimetallic case. The PS cartridge (Púlya so Stal'ným serdéchnikom - \"Bullet with a Steel core\") was introduced into service in 1949 for Soviet 7.62x39mm caliber weaponry, and over the years has undergone numerous changes in the materials used for its construction. Thanks to the tempered steel core that this model has, it is able to pierce through basic ballistic body protections as well as some intermediate models in addition to provide a significant stopping power effect, however, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 27,
+    "fields": {
+        "name": "7N23 BP gzh",
+        "caliber": "7.62x39mm",
+        "penetration": 47,
+        "damage": 58,
+        "armorDamage": 63.0,
+        "muzzleV": 730,
+        "description": "A 7.62x39mm BP gzh (GRAU Index - 7N23) cartridge with a 7.9 gram armor-piercing bullet with a hardened carbon steel core with lead cladding on the tip and a bimetallic jacket, in a bimetallic case. This BP bullet (Bronebóynaya Púlya - \"Armor-piercing Bullet\") was developed in the 1990s based on the 7.62x39mm PS gzh cartridge to improve its design and penetration capabilities, as a longer and narrower reinforced steel core was chosen, allowing it to pierce through basic and intermediate body ballistic protections in addition to provide a significant stopping power effect, however, it has a significant bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 28,
+    "fields": {
+        "name": "7.62x39mm FMJ",
+        "caliber": "7.62x39mm",
+        "penetration": 26,
+        "damage": 63,
+        "armorDamage": 33.0,
+        "muzzleV": 775,
+        "description": "Lead bullet with full metal jacket. Excellent for practical and recreational shooting."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 29,
+    "fields": {
+        "name": "7.62x39mm HP",
+        "caliber": "7.62x39mm",
+        "penetration": 15,
+        "damage": 80,
+        "armorDamage": 20.0,
+        "muzzleV": 754,
+        "description": "A 7.62x39mm cartridge with an 8 gram lead core hollow-point (HP) bullet with a bimetallic semi-jacket in a steel case; intended for hunting, home defense, and target practice. The bullet in this cartridge has an excellent expansion and impact energy that give it outstanding stopping power effects, as well as being able to cause substantial adverse effects on the target after impact, making it a good choice for hunting."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 30,
+    "fields": {
+        "name": "MAI AP",
+        "caliber": "7.62x39mm",
+        "penetration": 58,
+        "damage": 53,
+        "armorDamage": 76.0,
+        "muzzleV": 875,
+        "description": "A 7.62x39mm MAI AP cartridge with a two-part armor-piercing projectile, the bullet consists of a sabot and a tungsten carbide penetrator body, in a steel case. This bullet was designed by MAI to increase the penetration capabilities of the 7.62x39mm caliber, thanks to its muzzle velocity and peculiar design, it is capable of piercing basic and intermediate ballistic body protections, in addition to providing outstanding results against some modern specialized protection models, however, it has a high bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 31,
+    "fields": {
+        "name": "7N27 PP gzh",
+        "caliber": "7.62x39mm",
+        "penetration": 41,
+        "damage": 59,
+        "armorDamage": 57.0,
+        "muzzleV": 732,
+        "description": "A PP gzh (GRAU index - 7N27) cartridge with an improved penetration bullet. The PP bullet consists of a tompak-clad steel jacket with a truncated tip, a sharp core of hardened steel, a cap of thin metal foil coated with green varnish, and a lead jacket. The foil is used to prevent wear and tear on the gun and magazine when feeding cartridges."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 32,
+    "fields": {
+        "name": "7.62x39mm SP",
+        "caliber": "7.62x39mm",
+        "penetration": 20,
+        "damage": 68,
+        "armorDamage": 27.0,
+        "muzzleV": 772,
+        "description": "7.62x39 rifled ammunition with SP 123 gr (8 g) bullet is great for practice and recreational shooting."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 33,
+    "fields": {
+        "name": "57-T-231PM1 T-45M1 gzh",
+        "caliber": "7.62x39mm",
+        "penetration": 30,
+        "damage": 65,
+        "armorDamage": 46.0,
+        "muzzleV": 720,
+        "description": "A 7.62x39mm T-45M1 gzh (GAU Index - 57-T-231PM1) cartridge with a 7.6 gram lead core tracer bullet with a bimetallic jacket, in a bimetallic case; intended for target designation and fire adjustment in battle (Trace color: Red). This tracer cartridge is an upgraded version of the T-45 model (GAU Index - 57-T-231), as it provides longer distance tracing capabilities. And despite the rudimentary design of the bullet, it can pierce through basic ballistic body protections as well as some intermediate models in addition to provide a considerable stopping power effect, however, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 34,
+    "fields": {
+        "name": "57-N-231U US gzh",
+        "caliber": "7.62x39mm",
+        "penetration": 29,
+        "damage": 56,
+        "armorDamage": 42.0,
+        "muzzleV": 301,
+        "description": "A 7.62x39mm US gzh (GAU Index - 57-N-231U) cartridge with a 12.6 gram subsonic bullet with a pointed heat-strengthened steel core over a lead base with a bimetallic jacket, in a bimetallic case with a reduced charge. This US cartridge (Umén'shennoy Skórosti - \"Reduced Speed\") was designed in the 1950s for use in conjunction with a suppressor, achieving an excellent noise reduction in addition to ensuring the cycle of Soviet 7.62x39mm caliber weaponry and, thanks to its design, the bullet is capable of piercing through basic ballistic body protections, however, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 35,
+    "fields": {
+        "name": "7N1 PS gzh",
+        "caliber": "7.62x54mmR",
+        "penetration": 45,
+        "damage": 84,
+        "armorDamage": 84.0,
+        "muzzleV": 875,
+        "description": "A 7.62x54mm R PS gzh (GRAU Index - 7N1) cartridge with a 9.8 gram bullet with a pointed steel core over a lead base with a bimetallic jacket, in a bimetallic case. This PS cartridge was developed by TsNIITochMash in the mid-1960s from the 7.62x54mm R LPS gzh cartridge specifically to increase its accuracy when fired from a sniper or designated marksman rifles, such as the SVD and its variants, being able of piercing through basic and intermediate ballistic body protections as well as providing an outstanding stopping power effect."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 36,
+    "fields": {
+        "name": "7BT1 BT gzh",
+        "caliber": "7.62x54mmR",
+        "penetration": 55,
+        "damage": 78,
+        "armorDamage": 87.0,
+        "muzzleV": 875,
+        "description": "A 7.62x54mm R BT gzh (GRAU Index - 7BT1) cartridge with a 9.2 gram armor-piercing tracer bullet with a pointed heat-strengthened steel core with a bimetallic jacket, in a bimetallic case; intended for target designation and fire adjustment in battle (Trace color: Green). This BT bullet (Bronebóynaya Trassíruyushchaya - \"Armor-piercing Tracer\") it's an improved version of the used in the 7.62x54mm R T-46M cartridge, since the lead core was replaced by one of heat-strengthened steel, providing automatic firearms with penetration capabilities against basic, intermediate and specialized ballistic body protections as well as providing a significant stopping power effect."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 37,
+    "fields": {
+        "name": "7.62x54mmR FMJ",
+        "caliber": "7.62x54mmR",
+        "penetration": 36,
+        "damage": 84,
+        "armorDamage": 63.0,
+        "muzzleV": 760,
+        "description": "Full Metal Jacket bullet. Standard lead core with a metallic jacket. Best for training and target shooting applications."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 38,
+    "fields": {
+        "name": "HP BT",
+        "caliber": "7.62x54mmR",
+        "penetration": 26,
+        "damage": 102,
+        "armorDamage": 37.0,
+        "muzzleV": 807,
+        "description": "HPBT (Hollow Point Boat Tail) - an HP-type bullet with a streamlined or tapered tail. HP (Hollow Point) - a semi-hollow point bullet with a hole in the nose."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 39,
+    "fields": {
+        "name": "7N37 BS gs",
+        "caliber": "7.62x54mmR",
+        "penetration": 70,
+        "damage": 72,
+        "armorDamage": 88.0,
+        "muzzleV": 785,
+        "description": "A 7.62x54mm R BS gs (GRAU Index - 7N37) cartridge with a 12.2 gram armor-piercing bullet with a pointed tungsten carbide core over a lead base with a bimetallic jacket, in a steel case. This BS bullet (Bronebóynaya Spetsiál'naya - \"Armor-piercing Special\") was developed by TsNIITochMash in the 2010s to greatly increase the penetration capabilities of designated marksman rifles such as the SVD and its variants, being able of piercing through the most modern specialized ballistic body protections, in addition to being capable of piercing light covers and light armored vehicles despite having a relatively low muzzle velocity compared to other cartridges. However, due to its design, it has a significant bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 40,
+    "fields": {
+        "name": "57-N-323S LPS gzh",
+        "caliber": "7.62x54mmR",
+        "penetration": 42,
+        "damage": 81,
+        "armorDamage": 78.0,
+        "muzzleV": 865,
+        "description": "A 7.62x54mm R LPS gzh (GRAU Index - 57-N-323S) cartridge with a 9.6 gram steel core bullet with a lead cladding and a bimetallic jacket, in a bimetallic case. The LPS cartridge (Lyógkaya Púlya so Stal'ným serdéchnikom - \"Light Steel core Bullet\") was introduced into service in 1953 for Soviet 7.62x54mm R caliber weaponry, and over the years has undergone numerous changes in the materials used for its construction. Thanks to its steel core, it is capable of piercing through basic and intermediate ballistic body protections in addition to providing a considerable stopping power effect, however, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 41,
+    "fields": {
+        "name": "7N14 SNB gzh",
+        "caliber": "7.62x54mmR",
+        "penetration": 62,
+        "damage": 75,
+        "armorDamage": 87.0,
+        "muzzleV": 875,
+        "description": "A 7.62x54mm R SNB gzh (GRAU Index - 7N14) cartridge with a 9.8 gram armor-piercing bullet with a pointed heat-strengthened steel core over a lead base with a bimetallic jacket, in a bimetallic case. This SNB cartridge (SNíperskiy s Bronebóynoy púley - \"Sniper with Armor-piercing bullet\") was developed in the mid-1990s as a modernization of the 7.62x54mm R PS gzh cartridge to improve its penetration capabilities when fired from a sniper or designated marksman rifles, managing of piercing specialized ballistic body protections as well as providing a significant stopping power effect."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 42,
+    "fields": {
+        "name": "SP BT",
+        "caliber": "7.62x54mmR",
+        "penetration": 31,
+        "damage": 92,
+        "armorDamage": 56.0,
+        "muzzleV": 703,
+        "description": "180gr Soft Point Boat Tail large game cartridges are designed for use on deer, large pig and other large game where greater stopping power is required."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 43,
+    "fields": {
+        "name": "7T2M T-46M gzh",
+        "caliber": "7.62x54mmR",
+        "penetration": 41,
+        "damage": 82,
+        "armorDamage": 83.0,
+        "muzzleV": 800,
+        "description": "A 7.62x54mm R T-46M gzh (GRAU Index - 7T2M) cartridge with a 9.6 gram lead core tracer bullet with a bimetallic jacket, in a bimetallic case; intended for target designation and fire adjustment in battle (Trace color: Green). This tracer cartridge is a modernized version of the T-46 model (GRAU Index - 7T2), as it provides longer distance tracing capabilities and has similar ballistic effectiveness to the LPS gzh cartridge (GRAU Index - 57-N-323S), because despite the bullet rudimentary design, it is able of piercing through basic and intermediate ballistic body protections in addition to providing a considerable stopping power effect, however, it has a significant bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 44,
+    "fields": {
+        "name": ".300 BLK AP",
+        "caliber": ".300 BLK",
+        "penetration": 48,
+        "damage": 51,
+        "armorDamage": 65.0,
+        "muzzleV": 635,
+        "description": "A .300 Blackout (7.62x35mm) AP cartridge loaded with an 8.4 gram armor-piercing bullet from a 7.62x51mm NATO M80A1 cartridge, composed of a steel penetrator tip over a copper alloy core with a copper semi-jacket in a brass case. Despite the bullet's own characteristics when used in a full-power cartridge, these are affected when transferred to an intermediate cartridge, however, the bullet continues to have capabilities to pierce basic and intermediate body ballistic protections, in addition to being able to cause substantial adverse effects on the target after impact. Its design also allows it to be used in STANAG 5.56x45mm NATO magazines without any issues."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 45,
+    "fields": {
+        "name": ".300 BLK BCP FMJ",
+        "caliber": ".300 BLK",
+        "penetration": 30,
+        "damage": 60,
+        "armorDamage": 36.0,
+        "muzzleV": 605,
+        "description": "A .300 Blackout (7.62x35mm) BCP FMJ cartridge with a 9.4 gram lead core bullet with a bimetallic jacket in a steel case; intended for hunting, home defense, and target practice, produced by Barnaul Cartridge Plant. Thanks to its rudimentary design, this cartridge is one of the most economical options of its caliber, and despite this, the bullet in this cartridge has capabilities to pierce basic ballistic body protection, as well as certain intermediate models in addition to provide a considerable stopping power effect, however, it has a significant bounce probability on various surfaces. Its design also allows it to be used in STANAG 5.56x45mm NATO magazines without any problem."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 46,
+    "fields": {
+        "name": "CBJ",
+        "caliber": ".300 BLK",
+        "penetration": 43,
+        "damage": 58,
+        "armorDamage": 57.0,
+        "muzzleV": 725,
+        "description": "Experimental armor piercing round by CBJ Tech. Contains a 6.1g tungsten core projectile inside 1g plastic sabot. It has improved armor penetrating capabilities and improved velocity."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 47,
+    "fields": {
+        "name": ".300 BLK M62 Tracer",
+        "caliber": ".300 BLK",
+        "penetration": 36,
+        "damage": 54,
+        "armorDamage": 40.0,
+        "muzzleV": 442,
+        "description": "A .300 Blackout (7.62x35mm) M62 Tracer cartridge loaded with a 9.2 gram tracer bullet from a 7.62x51mm NATO M62 cartridge, composed of a lead-antimony alloy core with a bimetallic jacket, in a brass case; intended for target designation and fire adjustment in battle (Trace color: Red). Despite the bullet's own characteristics when used in a full-power cartridge, these are affected when transferred to an intermediate cartridge, still, the bullet continues to have capabilities to pierce basic ballistic body protections as well as some intermediate models. Hoever, it has a high bounce probability off various surfaces. Its design also allows it to be used in STANAG 5.56x45mm NATO magazines without any issues."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 48,
+    "fields": {
+        "name": "V-Max",
+        "caliber": ".300 BLK",
+        "penetration": 20,
+        "damage": 72,
+        "armorDamage": 25.0,
+        "muzzleV": 723,
+        "description": "A .300 Blackout (7.62x35mm) V-Max cartridge with a 7.1 gram lead core polymer tipped expansive bullet with a copper metal jacket, in a brass case. This bullet features a ballistic tip that improves its accuracy and acts as a wedge on the lead core upon impact, allowing the bullet to expand and cause considerable damage on the target. Despite the peculiarity of its design, it is able to pierce basic ballistic body protections. Its design also allows it to be used in STANAG 5.56x45mm NATO magazines without any issues."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 49,
+    "fields": {
+        "name": ".300 Whisper",
+        "caliber": ".300 BLK",
+        "penetration": 14,
+        "damage": 90,
+        "armorDamage": 18.0,
+        "muzzleV": 853,
+        "description": "The Whisper cartridge is a lightweight, hyper velocity design using an aluminum core and pre-stressed jacket. The aluminum core initiates the expansion slightly after contact, pressing back into the pre-stressed jacket and activating a violent, incapacitating energy transfer. The cartridge is ideal for close fire contacts of unarmored and/or lightly armored targets. Not to be mistaken for .300 Blackout, since Whisper was developed almost 20 years before it."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 50,
+    "fields": {
+        "name": "7.62x51mm BCP FMJ",
+        "caliber": "7.62x51mm",
+        "penetration": 37,
+        "damage": 83,
+        "armorDamage": 56.0,
+        "muzzleV": 840,
+        "description": "A 7.62x51mm BCP FMJ cartridge with a 10.9 gram lead core bullet with a bimetallic jacket in a steel case;. Intended for hunting, home defense, and target practice, produced by Barnaul Cartridge Plant. Despite its rudimentary design, this cartridge is capable of providing an outstanding stopping power effect, as well as being able to pierce through basic ballistic body protections as well as some intermediate models."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 51,
+    "fields": {
+        "name": "M61 AP",
+        "caliber": "7.62x51mm",
+        "penetration": 60,
+        "damage": 73,
+        "armorDamage": 79.0,
+        "muzzleV": 833,
+        "description": "A 7.62x51mm NATO M61 cartridge with a 9.8 gram armor-piercing bullet with a hardened steel core with lead cladding on the tip and a copper jacket, in a brass case. This cartridge was designed in the 1950s based on the .30-06 Springfield AP M2 cartridge to provide the United States Army with an armor-piercing bullet for 7.62x51mm NATO caliber automatic weaponry, being able to pierce through the most modern specialized ballistic body protections, in addition to provide a significant stopping power effect. However, it has a significant bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 52,
+    "fields": {
+        "name": "7.62x51mm M62 Tracer",
+        "caliber": "7.62x51mm",
+        "penetration": 42,
+        "damage": 82,
+        "armorDamage": 65.0,
+        "muzzleV": 820,
+        "description": "A 7.62x51mm NATO M62 cartridge with a 9.2 gram lead-antimony alloy core tracer bullet with a bimetallic jacket, in a brass case; intended for target designation and fire adjustment in battle (Trace color: Green). This cartridge was designed to provide tracing capabilities to the 7.62x51mm NATO caliber automatic weaponry used by the United States Army, being able to pierce through basic and intermediate body ballistic protections, in addition to provide a considerable stopping power effect. However, it has a high bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 53,
+    "fields": {
+        "name": "M80 Ball",
+        "caliber": "7.62x51mm",
+        "penetration": 43,
+        "damage": 80,
+        "armorDamage": 67.0,
+        "muzzleV": 820,
+        "description": "A 7.62x51mm NATO M80 cartridge with a 9.5 gram lead-antimony alloy core bullet with a bimetallic jacket, in a brass case. This cartridge was adopted in the United States Armed Forces as a replacement for the 7.62x51mm NATO M59 cartridge after the Vietnam War as standard ammunition, as it provides a considerable stopping power effect as well as being able to pierce through basic and intermediate body ballistic protections. However, it has a high bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 54,
+    "fields": {
+        "name": "M80A1 EPR",
+        "caliber": "7.62x51mm",
+        "penetration": 55,
+        "damage": 75,
+        "armorDamage": 74.0,
+        "muzzleV": 929,
+        "description": "A 7.62x51mm NATO M80A1 cartridge with a 124 grain armor-piercing copper jacket bullet with an exposed hardened steel penetrator, in a stainless steel casing. Designed as a replacement for the M80 cartridge to improve the armor penetration and ballistics of the cartridge as part of a program to eliminate the use of lead in small arms ammunition in the U.S. Army."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 55,
+    "fields": {
+        "name": "M993 AP",
+        "caliber": "7.62x51mm",
+        "penetration": 65,
+        "damage": 70,
+        "armorDamage": 85.0,
+        "muzzleV": 930,
+        "description": "A 7.62x51mm NATO M993 cartridge with an 8.2 gram armor-piercing bullet with a tungsten carbide penetrator over an aluminum base with a copper jacket, in a brass case. This cartridge was designed during the 1990s to provide United States Army personnel with capabilities to pierce light covers and light armored vehicles, in addition to providing excellent results against the most modern specialized ballistic body protections."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 56,
+    "fields": {
+        "name": "TCW SP",
+        "caliber": "7.62x51mm",
+        "penetration": 30,
+        "damage": 85,
+        "armorDamage": 25.0,
+        "muzzleV": 800,
+        "description": "A 7.62x51mm cartridge with a 10.7 gram lead core soft-point (SP) bullet with a bimetallic semi-jacket in a steel case; intended for hunting, home defense, and target practice, produced by Tula Cartridge Works. This cartridge is aimed at the amateur public, both hunting, recreational and sport shooting, thanks to its versatility, as well as being able to pierce through basic ballistic body protections and providing excellent results against intermediate models, however, it has a high probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 57,
+    "fields": {
+        "name": "Ultra Nosler",
+        "caliber": "7.62x51mm",
+        "penetration": 15,
+        "damage": 105,
+        "armorDamage": 40.0,
+        "muzzleV": 800,
+        "description": "A 7.62x51mm Ultra Nosler cartridge with a 10.6 gram soft-point bullet with two lead cores separated by a solid partition fused to the copper semi-jacketed, in a steel case; intended for hunting, and target practice. Thanks to its design, this cartridge provides one of the best energy transference of its caliber, being able to cause severe adverse effects on the target after impact due to the rear core, thus offering an outstanding stopping power effect."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 58,
+    "fields": {
+        "name": ".338 LM AP",
+        "caliber": ".338 LM",
+        "penetration": 79,
+        "damage": 115,
+        "armorDamage": 89.0,
+        "muzzleV": 849,
+        "description": "A .338 Lapua Magnum (8.6x70mm) AP cartridge with a two-part armor-piercing projectile of 15.4 grams, the bullet consists of a sabot and tungsten carbide penetrator body, in a brass case. This cartridge was designed to increase, in a limited way, the anti-materiel capabilities of the .338 Lapua Magnum caliber rifles, managing to pierce through light armored vehicles not to mention its excellent results against the modern specialized ballistic body protections as well as having a considerable stopping power effect and be able to inflict devastating adverse effects on the target after impact. However, due to its design, it has a significant probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 59,
+    "fields": {
+        "name": ".338 LM FMJ",
+        "caliber": ".338 LM",
+        "penetration": 47,
+        "damage": 122,
+        "armorDamage": 83.0,
+        "muzzleV": 900,
+        "description": "A .338 Lapua Magnum (8.6x70mm) FMJ cartridge with a 16.2 gram lead core bullet with a bimetallic jacket in a brass case. Despite its rudimentary design, this cartridge possesses capabilites of piercing basic and intermediate ballistic body protections, as well as having a considerable stopping power effect and be able to cause critical adverse effects on the target after impact. However, due to its design, it has a significant probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 60,
+    "fields": {
+        "name": "TAC-X",
+        "caliber": ".338 LM",
+        "penetration": 18,
+        "damage": 196,
+        "armorDamage": 55.0,
+        "muzzleV": 880,
+        "description": "A .338 Lapua Magnum (8.6x70mm) TAC-X cartridge with a 18.4 gram expansive bullet made entirely of copper in a brass case. The bullet of this cartridge provides a good impact grouping at long distances and is designed to be used in Big Game Hunting, as it has a superior stopping power effect for its caliber and is capable of causing critical adverse effects on the target. After impact, however, despite the high energy of the .338 Lapua Magnum caliber and due to the TAC-X bullet design, it has difficulties of piercing basic ballistic body protections and has a high probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 61,
+    "fields": {
+        "name": "UCW",
+        "caliber": ".338 LM",
+        "penetration": 32,
+        "damage": 142,
+        "armorDamage": 70.0,
+        "muzzleV": 849,
+        "description": "A .338 Lapua Magnum (8.6x70mm) UCW cartridge with a 16.2 gram lead core bullet with a brass jacket; intended for hunting and target practice, produced by Ulyanovsk Cartridge Works. This cartridge is intended for Big Game Hunting, as despite rudimentary design, it has an outstanding stopping power effect and is capable of causing severe adverse effects on the target after impact and can even pierce basic ballistic body protections as well as some intermediate models. However, due to its design, it has a high probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 62,
+    "fields": {
+        "name": ".50 BMG HP",
+        "caliber": ".50 BMG",
+        "penetration": 34,
+        "damage": 260,
+        "armorDamage": 22.0,
+        "muzzleV": 880,
+        "description": "A .50 BMG (12.7x99mm NATO) hollow point cartridge, developed in the USA. The cartridge has significant stopping power and is capable of inflicting devastating damage to the target upon impact, however the hollow point bullet design does not allow it to penetrate armor effectively."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 63,
+    "fields": {
+        "name": "M21 Tracer",
+        "caliber": ".50 BMG",
+        "penetration": 45,
+        "damage": 220,
+        "armorDamage": 55.0,
+        "muzzleV": 867,
+        "description": "A .50 BMG (12.7x99mm NATO) M21 \"headlight\" high-visibility tracer cartridge, developed in the USA and adopted in 1923 for Browning M2 machine guns, primarily designed to destroy light armored vehicles and neutralize enemy personnel behind light cover. The cartridge has significant stopping power and is capable of inflicting devastating damage to the target upon impact."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 64,
+    "fields": {
+        "name": "M33 Ball",
+        "caliber": ".50 BMG",
+        "penetration": 56,
+        "damage": 190,
+        "armorDamage": 85.0,
+        "muzzleV": 887,
+        "description": "A .50 BMG (12.7x99mm NATO) M33 Ball cartridge, developed in the USA and adopted in 1923 for Browning M2 machine guns, primarily designed to destroy light armored vehicles and neutralize enemy personnel behind light cover. The cartridge has significant stopping power and is capable of inflicting devastating damage to the target upon impact."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 65,
+    "fields": {
+        "name": "M903 SLAP",
+        "caliber": ".50 BMG",
+        "penetration": 115,
+        "damage": 160,
+        "armorDamage": 90.0,
+        "muzzleV": 1220,
+        "description": "A .50 BMG (12.7x99mm NATO) M903 SLAP (Saboted Light Armor Penetrator) cartridge. Created by placing a 7.62 armor-piercing bullet in a polymer container that separates after leaving the barrel. The cartridge has significant stopping power and is capable of inflicting devastating damage to the target upon impact."
     }
 },
 {
@@ -175,6 +890,608 @@
         "vertical_recoil": 40,
         "horizontal_recoil": 147,
         "description": "AS VAL MOD.4 is the fourth special modification of the integrally suppressed assault rifle, intended for Russian special operations units and task groups. The MOD.4 features improved controls: an enlarged magazine release button, additional safety selector lever, and an integrated custom charging handle. Developed by members of the BEAR Norvinsk brigade. \r\n90M's favorite."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 6,
+    "fields": {
+        "name": "Kalashnikov AK-74N",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 48,
+        "vertical_recoil": 71,
+        "horizontal_recoil": 181,
+        "description": "AK-74N (Avtomat Kalashnikova 74 Nochnoy - \"Kalashnikov's Automatic rifle 74 Night\") was developed in 1970 by M. T. Kalashnikov, became a further evolution of AKM due to adoption of the new 5.45x39 ammunition by the military. The key design difference from the standard AK-74 is a side mount for optical and night scopes."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 7,
+    "fields": {
+        "name": "TOZ Simonov SKS",
+        "category": "SAR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 40,
+        "ergonomics": 37,
+        "vertical_recoil": 97,
+        "horizontal_recoil": 225,
+        "description": "A Soviet semi-automatic carbine designed by Sergei Simonov for 7.62x39 cartridge and known abroad as SKS-45. Immensely popular both in CIS countries and in the West, this weapon is still in active service in some countries in form of various copies and modifications. This particular specimen comes from extended storage warehouses of Tula Arms Plant and haven't yet undergone the civilian weapon normalization procedure."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 8,
+    "fields": {
+        "name": "Kalashnikov AKS-74U",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 66.5,
+        "vertical_recoil": 80,
+        "horizontal_recoil": 201,
+        "description": "AKS-74U (Avtomat Kalashnikov Sladnoy 74 Ukorochenny - \"Kalashnikov's Shortened Automatic rifle 74 with a foldable stock\") is a shortened version of the AKS-74 assault rifle, developed in the early 80s for combat vehicle crews and airborned troops, also became very popular with law enforcement and special forces for its compact size."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 9,
+    "fields": {
+        "name": "Kalashnikov AKS-74UN",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 66.5,
+        "vertical_recoil": 80,
+        "horizontal_recoil": 201,
+        "description": "AKS-74UN (Avtomat Kalashnikov Sladnoy 74 Ukorochenny Nochnoy - \"Kalashnikov's Shortened Automatic rifle 74 Night with a foldable stock\") is a shortened version of the AKS-74 assault rifle, developed in the early 80s for combat vehicle crews and airborned troops, also became very popular with law enforcement and special forces for its compact size. The N (Nochnoy - \"Night\") version is equipeed with a dovetail mount for the installation of night vision scopes."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 10,
+    "fields": {
+        "name": "Kalashnikov AKS-74UB",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 49.5,
+        "vertical_recoil": 83,
+        "horizontal_recoil": 209,
+        "description": "A special version of the AKS-74U assault rifle, modification B (Besshumny - \"Silenced\") is issued with a dovetail scope mount, a sound suppressor device, and special sights designed for firing subsonic ammunition."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 11,
+    "fields": {
+        "name": "Molot Arms Simonov OP-SKS",
+        "category": "SAR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 40,
+        "ergonomics": 37,
+        "vertical_recoil": 97,
+        "horizontal_recoil": 225,
+        "description": "The Molot OP-SKS Carbine is designed for loading with 7,62x39 - the most popular ammunition. The weight and dimensions make the carbine ergonomic for shooters of any age and height. It has been used for all types of traditional Russian hunting for more than 50 years. Tested on predators in Africa, Southeast Asia, Central America, Middle East."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 12,
+    "fields": {
+        "name": "Kalashnikov AKM",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 42,
+        "vertical_recoil": 90,
+        "horizontal_recoil": 221,
+        "description": "The AKM (Avtomát Kaláshnikova Modernizírovanny - Kalashnikovs Automatic Rifle Modernised) 7.62x39mm automatic rifle was was adopted in 1959 to replace AK as a standard service weapon of the Soviet Army. Main differences compared to AK: enhanced accuracy range, lower weight, new stock, trigger, hammer retarder, muzzle compensator and other design changes aimed at improving the efficiency of the rifle."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 13,
+    "fields": {
+        "name": "Molot Arms VPO-136 Vepr-KM",
+        "category": "SAR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 52,
+        "vertical_recoil": 112,
+        "horizontal_recoil": 284,
+        "description": "The Molot Vepr-KM/VPO-136 carbine is based on the well-known Kalashnikov AKM and has an almost identical appearance, weight, and overall dimensions. Designed for hunting of medium and big game, as well as for sporting use."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 14,
+    "fields": {
+        "name": "Kalashnikov AKMS",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 52,
+        "vertical_recoil": 93,
+        "horizontal_recoil": 228,
+        "description": "AKMS (Avtomát Kaláshnikova Modernizírovanny Skladnóy - \"Kalashnikov's Automatic rifle Modernised with foldable stock\") 7.62x39mm assault rifle (GRAU Index - 6P4) is a variant of the AKM rifle with a folding shoulder piece (stock). Folds forward-down, under the handguard. Designed specifically for airborne troops."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 15,
+    "fields": {
+        "name": "Kalashnikov AKMN",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 44,
+        "vertical_recoil": 90,
+        "horizontal_recoil": 221,
+        "description": "AKMN (Avtomat Kalashnikova Modernizirovanny Nochnoy - \"Kalashnikov's Automatic Rifle Modernised Night\") is a small arms system consisting of a modified AKM automatic rifle with a dovetail mount for installation of the NSP family night vision scopes - NSP-2/3/3A, NSPU, NSPU-M."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 16,
+    "fields": {
+        "name": "Kalashnikov AKS-74N",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 56,
+        "vertical_recoil": 67,
+        "horizontal_recoil": 181,
+        "description": "AKS-74N (Avtomat Kalashnikov Sladnoy 74 Nochnoy - \"Kalashnikov's Automatic rifle 74 Night with a foldable stock\") 5.45x39mm assault rifle equipped with a side-folding metal shoulder stock, designed primarily for use with air assault infantry. The key design difference from the standard AKS-74 is a side dovetail mount for optical and night scopes."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 17,
+    "fields": {
+        "name": "Kalashnikov AKMSN",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 52,
+        "vertical_recoil": 93,
+        "horizontal_recoil": 228,
+        "description": "AKMSN 7.62x39 (Avtomát Kaláshnikova Modernizírovanny Skladnóy Nochnóy - \"Kalashnikov's Automatic rifle Modernised Night with a foldable stock\") is a modified AKMS automatic rifle with a dovetail mount for installation of the NSP family night vision scopes — NSP-2/3/3A, NSPU, NSPU-M."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 18,
+    "fields": {
+        "name": "Kalashnikov AK-74M",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 54.1,
+        "vertical_recoil": 69,
+        "horizontal_recoil": 176,
+        "description": "The AK-74M (Avtomat Kalashnikova 74 Modernizirovanny - \"Kalashnikov's Automatic rifle 74 Modernized\") 5.45x39mm assault rifle is a full-scale produced modernized version of the AK-74 that offers more versatility compared with its predecessor. Apart from several minor improvements, such as a lightened bolt and carrier assembly to reduce the impulse of the gas piston and bolt carrier during firing, the rifle features a new glass-filled polyamide stock that retains the shape of the original AK-74 fixed laminated wood stock, but side-folds to the left like the skeletonised AKS-74 buttstock, and also a dovetail side mount for installing various scopes. The AK-74M is a main service rifle of the Russian Federation."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 19,
+    "fields": {
+        "name": "Kalashnikov AK-101",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 650,
+        "ergonomics": 55.6,
+        "vertical_recoil": 71,
+        "horizontal_recoil": 179,
+        "description": "The AK-101 5.56x45mm assault rifle is a further modernized version of AK-74M base. AK-101 is equipped with a side-folding shoulder stock and a side mount for optical and night scopes. The rifle is chambered to fire 5.56x45mm NATO ammunition, and is designed entirely for export purposes. The 100-series AKs are produced by the Izhmash factories in Izhevsk, Russia."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 20,
+    "fields": {
+        "name": "Kalashnikov AK-102",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 600,
+        "ergonomics": 63.599999999999994,
+        "vertical_recoil": 74,
+        "horizontal_recoil": 202,
+        "description": "The AK-102 5.56x45mm assault rifle is a further modernized version of AK-74M base, more precisely a shortened version of AK-101. A short compact version equipped with a side-folding shoulder stock and a side mount for optical and night scopes. The AK-102 is chambered to fire 5.56x45mm NATO ammunition, and is designed entirely for export purposes. The 100-series AKs are produced by the Izhmash factories in Izhevsk, Russia."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 21,
+    "fields": {
+        "name": "Kalashnikov AK-103",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 54.1,
+        "vertical_recoil": 84,
+        "horizontal_recoil": 209,
+        "description": "The AK-103 7.62x39mm assault rifle is a further modernized version of AK-74M base. AK-103 is equipped with a side-folding shoulder stock and a side mount for optical and night scopes. The 100-series AKs are produced by the Izhmash factories in Izhevsk, Russia."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 22,
+    "fields": {
+        "name": "Kalashnikov AK-104",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 62.099999999999994,
+        "vertical_recoil": 86,
+        "horizontal_recoil": 227,
+        "description": "The AK-104 7.62x39mm assault rifle is a further modernized version of AK-74M base, more precisely a shortened version of AK-103. A short compact version equipped with a side-folding shoulder stock and a side mount for optical and night scopes. The 100-series AKs are produced by the Izhmash factories in Izhevsk, Russia."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 23,
+    "fields": {
+        "name": "Kalashnikov AK-105",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 600,
+        "ergonomics": 63.599999999999994,
+        "vertical_recoil": 73,
+        "horizontal_recoil": 201,
+        "description": "The AK-105 5.45x39mm assault rifle is a further modernized version of AK-74M base. A short compact version equipped with a side-folding shoulder stock and a side mount for optical and night scopes. The 100-series AKs are produced by the Izhmash factories in Izhevsk, Russia."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 24,
+    "fields": {
+        "name": "HK 416A5",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 850,
+        "ergonomics": 70.5,
+        "vertical_recoil": 80,
+        "horizontal_recoil": 228,
+        "description": "The HK416 A5 is a further development of the HK416 assault rifle in 5.56x45mm NATO caliber. The most striking changes compared to its previous versions as well as to market available AR platforms include an improved and tool-less gas regulator for suppressor use, a redesigned, user-friendly lower receiver, which allows complete ambidextrous operation of the weapon and ensures optimised magazine compatibility. Additionally, numerous technical improvements to maximize the safety of the operator, weapon reliability, ammunition compatibility, and durability under real operating conditions."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 25,
+    "fields": {
+        "name": "RPK-16",
+        "category": "MG",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 57.900000000000006,
+        "vertical_recoil": 68,
+        "horizontal_recoil": 202,
+        "description": "RPK-16 (Ruchnoy Pulemyot Kalashnikova 16 - \"Kalashnikov's Hand-held machine gun 16) is the newest Russian light machine gun chambered in 5.45x39mm rounds. Some key features of this new weapon are the quickly detachable barrels, enhanced ergonomics, and weaver rails on the handguard and dust cover."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 26,
+    "fields": {
+        "name": "Kalashnikov AK-74",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 47,
+        "vertical_recoil": 71,
+        "horizontal_recoil": 181,
+        "description": "The AK-74 (Avtomat Kalashnikova 74 - \"Kalashnikov's Automatic rifle 74\") 5.45x39mm assault rifle, developed in 1970 by M. T. Kalashnikov, became a further evolution of the AKM due to adoption of the new 5.45x39 ammunition by the military. The AK-74 was equipped with a new buttstock, handguard (which retained the AKM-type finger swells), and gas cylinder. The stock has a shoulder pad different from that on the AKM, which is rubber and serrated for improved seating against the shooter. In addition, there are lightening cuts on each side of the buttstock. The buttstock, lower handguard, and upper heatguard were first manufactured from laminated wood, this later changed to a synthetic, plum or dark brown colored fiberglass."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 27,
+    "fields": {
+        "name": "Kalashnikov AKS-74",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 55,
+        "vertical_recoil": 67,
+        "horizontal_recoil": 181,
+        "description": "The AKS-74 (Avtomat Kalashnikov Sladnoy 74 - \"Kalashnikov's Automatic rifle 74 with a foldable stock\") 5.45x39mm assault rifle is a variant of AK-74 equipped with a side-folding metal shoulder stock, designed primarily for use with air assault infantry and developed alongside the basic AK-74. The AKS-74 stock is fabricated from stamped sheet metal struts, machine pressed into a \"U\" shape and assembled by punch fit and welding."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 28,
+    "fields": {
+        "name": "ADAR 2-15",
+        "category": "SAR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 62.5,
+        "vertical_recoil": 80,
+        "horizontal_recoil": 228,
+        "description": "The ADAR 2-15 Russian civilian carbine that is based on the design of the AR-15. The carbine is produced in St. Petersburg with use of Israeli components and chrome barrels made by Molot Arms."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 29,
+    "fields": {
+        "name": "Desert Tech MDR",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 650,
+        "ergonomics": 70.5,
+        "vertical_recoil": 68,
+        "horizontal_recoil": 223,
+        "description": "The MDR 5.56x45 bullpup assault rifle, designed and manufactured by Desert Tech LLC. A modular multi-caliber weapon with a compact bullpup layout intended for use by police and military special operations. Barrel lengths and calibers can be changed by the end-user within minutes with a minimum amount of tools."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 30,
+    "fields": {
+        "name": "Lone Star TX-15 DML",
+        "category": "SAR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 43.2,
+        "vertical_recoil": 54,
+        "horizontal_recoil": 156,
+        "description": "The Lone Star Armory TX15 Designated Marksman Light (DML) is a high precision civilian rifle designed on the AR-15 system base, chambered in 5.56x45 rounds."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 31,
+    "fields": {
+        "name": "SIG MCX",
+        "category": "AR",
+        "caliber": ".300 BLK",
+        "fire_rate": 800,
+        "ergonomics": 71.5,
+        "vertical_recoil": 82,
+        "horizontal_recoil": 228,
+        "description": "The .300 Blackout MCX line, designed and manufactured by SIG Sauer, is available in both semi-automatic and automatic versions and features a short-stroke gas piston system, which is inherited from the earlier SIG MPX submachine gun. The .300 Blackout ammo and the MCX are compatible with all AR-15 magazines."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 32,
+    "fields": {
+        "name": "CMMG Mk47 Mutant",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 650,
+        "ergonomics": 69,
+        "vertical_recoil": 85,
+        "horizontal_recoil": 211,
+        "description": "CMMG Mk47 Mutant, an American-made carbine chambered in 7.62x39mm, manufactured by CMMG Inc. Works with all types of AK magazines, including steel, polymer and drums. The carbine has shown exceptional reliability, which, together with the classic ergonomics of the AR system, gives an excellent example of a firearm. This variant features a fully automatic firing mode, for Law Enforcement and Millitary use only."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 33,
+    "fields": {
+        "name": "FN SCAR-L",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 650,
+        "ergonomics": 28,
+        "vertical_recoil": 53,
+        "horizontal_recoil": 165,
+        "description": "The FN SCAR-L (Special Operation Forces Combat Assault Rifle - Light) assault rifle chambered in 5.56x45 NATO rounds, was adopted by USSOCOM (United States Special Operations Command) as the Mk 16. Features a side-folding polymer stock and a free-floating, cold hammer-forged Mil-Spec barrel with hardchromed bore. Fully-ambidextrous operating controls instantly adapt the SCAR to any user or any shooting position. The receiver-integrated optical rail plus three accessory rails enable mounting of a wide variety of scopes, electronic sights, tactical lights and lasers. Manufactured by Fabrique Nationale Herstal. Comes in black and flat dark earth."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 34,
+    "fields": {
+        "name": "HK G36",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 750,
+        "ergonomics": 52.5,
+        "vertical_recoil": 69,
+        "horizontal_recoil": 195,
+        "description": "G36 is a 5.56x45mm assault rifle designed in the early 1990s by German company Heckler & Koch as a replacement for the heavier 7.62x51mm G3 battle rifle. It was accepted into service with the Bundeswehr in 1997, replacing the G3. Since then, it has also been a popular export, and the G36 has seen active service in military and police units in several countries, including Germany, Spain, and the United Kingdom."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 35,
+    "fields": {
+        "name": "Rifle Dynamics RD-704",
+        "category": "AR",
+        "caliber": "7.62x39mm",
+        "fire_rate": 600,
+        "ergonomics": 68.6,
+        "vertical_recoil": 87,
+        "horizontal_recoil": 203,
+        "description": "Rifle Dynamics 704 assault rifle 7.62x39mm, an improved version of the AK system manufactured by Rifle Dynamics. The main difference from the standard AK: the design of the front part shifts the center of gravity closer to the receiver, which significantly improves the controllability of the weapon."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 36,
+    "fields": {
+        "name": "SAG AK-545",
+        "category": "SAR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 80.5,
+        "vertical_recoil": 66,
+        "horizontal_recoil": 192,
+        "description": "The AK-545 carbine by Sureshot Armament Group, based on modern AK platforms."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 37,
+    "fields": {
+        "name": "SAG AK-545 Short",
+        "category": "SAR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 650,
+        "ergonomics": 80.5,
+        "vertical_recoil": 63,
+        "horizontal_recoil": 182,
+        "description": "A shortened version of the Sureshot Armament Group AK-545 carbine based on modern AK platforms."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 38,
+    "fields": {
+        "name": "Steyr AUG A1",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 715,
+        "ergonomics": 72,
+        "vertical_recoil": 75,
+        "horizontal_recoil": 222,
+        "description": "Steyr AUG A1 is a 5.56x45 bullpup assault rifle, developed by the Austrian company Steyr-Daimler-Puch. AUG is known for good ergonomics, decent accuracy, low recoil and sufficient reliability. The rifle also stands out for its futuristic design."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 39,
+    "fields": {
+        "name": "Steyr AUG A3",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 715,
+        "ergonomics": 73,
+        "vertical_recoil": 73,
+        "horizontal_recoil": 208,
+        "description": "Steyr AUG A3 is a 5.56x45 bullpup assault rifle, developed by the Austrian company Steyr-Daimler-Puch. AUG is known for good ergonomics, decent accuracy, low recoil and sufficient reliability. The rifle also stands out for its futuristic design. The A3 version features a bolt-catch button."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 40,
+    "fields": {
+        "name": "Kalashnikov AK-12",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 700,
+        "ergonomics": 65.9,
+        "vertical_recoil": 70,
+        "horizontal_recoil": 212,
+        "description": "The Kalashnikov AK-12 5.45 automatic rifle is the primary model of individual small arms for personnel of motorized and other units of the Russian Armed Forces. The AK-12 is a part of the Ratnik equipment system."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 41,
+    "fields": {
+        "name": "Degtyarev RPD",
+        "category": "MG",
+        "caliber": "7.62x39mm",
+        "fire_rate": 700,
+        "ergonomics": 24,
+        "vertical_recoil": 73,
+        "horizontal_recoil": 344,
+        "description": "The Degtyarev hand-held machine gun chambered in 7.62x39 caliber. This machine gun was adopted by the Soviet Army and was used as a means of reinforcing infantry squads and platoons from the late forties to the early sixties. The RPD is elegantly designed, resulting in a compact, reliable and quite powerful fire support weapon. Manufactured by V.A. Degtyarev Plant."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 42,
+    "fields": {
+        "name": "Degtyarev RPDN",
+        "category": "MG",
+        "caliber": "7.62x39mm",
+        "fire_rate": 700,
+        "ergonomics": 24,
+        "vertical_recoil": 73,
+        "horizontal_recoil": 344,
+        "description": "The Degtyarev hand-held machine gun chambered in 7.62x39 caliber. This machine gun was adopted by the Soviet Army and was used as a means of reinforcing infantry squads and platoons from the late forties to the early sixties. The RPD is elegantly designed, resulting in a compact, reliable and quite powerful fire support weapon. The RPDN variant is equipped with a hinged dovetail mount for installing optics. Manufactured by V.A. Degtyarev Plant."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 43,
+    "fields": {
+        "name": "Aklys Defense Velociraptor",
+        "category": "AR",
+        "caliber": ".300 BLK",
+        "fire_rate": 600,
+        "ergonomics": 67.5,
+        "vertical_recoil": 76,
+        "horizontal_recoil": 205,
+        "description": "A special modification based on the AK assault rifle chambered in .300 Blackout caliber, manufactured by Aklys Defense. It replaces the standard barrel assembly with a modified integrally suppressed barrel, which allowed to achieve a significantly reduced sound signature."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 44,
+    "fields": {
+        "name": "Colt M16A1",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 35.5,
+        "vertical_recoil": 74,
+        "horizontal_recoil": 212,
+        "description": "An American-made 5.56x45mm assault rifle developed by Colt in the late 1960s as an improved variant of the original AR-15/M16 design. The M16A1 became the standard service rifle of the US military during the Vietnam War, featuring a forward assist and other refinements for reliability in harsh conditions. Though considered outdated by modern standards, it remains a durable and accurate weapon prized by collectors and shooters alike."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 45,
+    "fields": {
+        "name": "Colt M16A2",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 32.5,
+        "vertical_recoil": 69,
+        "horizontal_recoil": 200,
+        "description": "A later evolution of the M16 platform, the M16A2 introduced a burst-fire mechanism, improved iron sights, handguard and buttstock for greater control and durability. Chambered for 5.56x45mm NATO ammunition, it served as the primary service rifle for the U.S. military throughout the 1980s and 1990s. Known for its precision and dependability, the M16A2 remains a benchmark for modern assault rifle design."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 46,
+    "fields": {
+        "name": "Custom Guns NL545 (DI)",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 800,
+        "ergonomics": 60,
+        "vertical_recoil": 64,
+        "horizontal_recoil": 187,
+        "description": "A Russian assault rifle that combines the ergonomics of the AR-15 platform with the widely available 5.45x39mm cartridge. Manufactured by Custom Guns. This variant uses a bolt carrier group in a direct gas impingement configuration."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 47,
+    "fields": {
+        "name": "Custom Guns NL545 (GP)",
+        "category": "AR",
+        "caliber": "5.45x39mm",
+        "fire_rate": 850,
+        "ergonomics": 57,
+        "vertical_recoil": 66,
+        "horizontal_recoil": 191,
+        "description": "A Russian assault rifle that combines the ergonomics of the AR-15 platform with the widely available 5.45x39mm cartridge. Manufactured by Custom Guns. This variant uses a bolt carrier group in a short-stroke gas piston configuration."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 48,
+    "fields": {
+        "name": "Howa Type 20",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 700,
+        "ergonomics": 67.5,
+        "vertical_recoil": 56,
+        "horizontal_recoil": 155,
+        "description": "A Japanese 5.56x45 assault rifle developed by Howa Machinery as the successor to the Type 89. Designed to meet modern battlefield requirements, it features improved ergonomics, ambidextrous controls, and enhanced reliability in harsh environments. Currently in service with the Japan Ground Self-Defense Force."
     }
 }
 ]

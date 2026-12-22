@@ -1,0 +1,4 @@
+<form method="post" action="{% url route item.pk %}" class="delete">
+    {% csrf_token %}
+    <button aria-label="Delete {{ item.name }}">Delete</button>
+</form>

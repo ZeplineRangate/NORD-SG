@@ -1,33 +1,23 @@
-{% load static %}
-<link rel="stylesheet" href="{% static 'armor/navbar.css' %}">
-
-<nav class="navbar">
-    <a href="{% url 'index' %}">
-        <strong>NORD-SG</strong>
-    </a>
-
+{% with route=request.resolver_match.url_name %}
+<nav class="navbar" aria-label="Main">
+    <a class="brand" href="{% url 'index' %}"><strong>NORD-SG</strong></a>
     <div class="nav-links">
-        <a href="{% url 'index' %}">Home</a>
-        <a href="{% url 'armor-list' %}">Armor</a>
-        <a href="{% url 'ammo-list' %}">Ammunition</a>
-        <a href="{% url 'weapon-list' %}">Weapons</a>
-
+        <a href="{% url 'index' %}" {% if route == 'index' %}aria-current="page"{% endif %}>Home</a>
+        <a href="{% url 'armor-list' %}" {% if 'armor-' in route %}aria-current="true"{% endif %}>Armor</a>
+        <a href="{% url 'ammo-list' %}" {% if 'ammo-' in route or 'ammunition-' in route %}aria-current="true"{% endif %}>Ammunition</a>
+        <a href="{% url 'weapon-list' %}" {% if 'weapon-' in route %}aria-current="true"{% endif %}>Weapons</a>
+    </div>
+    <div class="account">
         {% if user.is_authenticated %}
-            <a href="{% url 'profile' %}">
-                {% if user.profile.nickname %}
-                    {{ user.profile.nickname }}
-                {% else %}
-                    {{ user.username }}
-                {% endif %}
-            </a>
-
+            <a href="{% url 'profile' %}" {% if route == 'profile' %}aria-current="page"{% endif %}>{{ user.profile.nickname|default:user.username }}</a>
             <form method="post" action="{% url 'logout' %}">
                 {% csrf_token %}
                 <button type="submit">Logout</button>
             </form>
         {% else %}
-            <a href="{% url 'login' %}">Login</a>
-            <a href="{% url 'register' %}">Register</a>
+            <a href="{% url 'login' %}" {% if route == 'login' %}aria-current="page"{% endif %}>Login</a>
+            <a href="{% url 'register' %}" {% if route == 'register' %}aria-current="page"{% endif %}>Register</a>
         {% endif %}
     </div>
 </nav>
+{% endwith %}

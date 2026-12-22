@@ -12,24 +12,21 @@ and permission-based equipment management.
 
 ## Preview
 
+![NORD-SG homepage with the HK 416A5 point cloud](docs/screenshots/home.png)
+
+### Equipment and Favorites
+
+Select a screenshot to view it at full size.
+
+| Weapons | Ammunition |
+|:---:|:---:|
+| [![Weapon list sorted by caliber](docs/screenshots/weapons.png)](docs/screenshots/weapons.png) | [![Ammunition statistics and comparison selectors](docs/screenshots/ammunition.png)](docs/screenshots/ammunition.png) |
+| **Armor** | **Profile and Favorites** |
+| [![Armor cards with class and durability](docs/screenshots/armor.png)](docs/screenshots/armor.png) | [![Demo profile with saved equipment](docs/screenshots/profile.png)](docs/screenshots/profile.png) |
+
 ### Ammunition Comparison
 
-![Ammunition Comparison](docs/screenshots/comparison.png)
-
-### Equipment Database
-
-| Weapons | Armor |
-|:---:|:---:|
-| ![Weapons](docs/screenshots/weapons.png) | ![Armor](docs/screenshots/armor.png) |
-
-### User Profile and Favorites
-
-![User Profile](docs/screenshots/profile.png)
-
-### Homepage
-
-![Homepage](docs/screenshots/home.png)
-
+![M995 and M855 compared side by side](docs/screenshots/comparison.png)
 
 ## Features
 

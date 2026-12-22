@@ -1,95 +1,42 @@
-{% load static %}
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <title>My Profile - NORD-SG</title>
-
-    <link rel="stylesheet"
-          href="{% static 'armor/style.css' %}">
-</head>
-
-<body>
-
-{% include 'armor/navbar.html' %}
-
-<main class="page-content">
-
-    <h1>My Profile</h1>
-
-    <h2>Account Information</h2>
-
-    <p>
-        <strong>Username:</strong>
-        {{ user.username }}
-    </p>
-
-    <p>
-        <strong>Nickname:</strong>
-        {{ profile.nickname|default:"Not set" }}
-    </p>
-
-    <h3>Edit Nickname</h3>
-
-    <form method="post" action="{% url 'profile' %}">
-        {% csrf_token %}
-
-        {{ form.as_p }}
-
-        <button type="submit">Save Nickname</button>
-    </form>
-
-    <p>
-        <strong>Role:</strong>
-        {{ role }}
-    </p>
-
-    <hr>
-
-    <h2>My Favorites</h2>
-
-    <h3>Armor</h3>
-    <ul>
+{% extends 'armor/base.html' %}
+{% block title %}My profile{% endblock %}
+{% block content %}
+<span class="eyebrow">Account</span>
+<h1>My profile</h1>
+<div class="columns profile">
+    <section class="panel">
+        <h2>Account information</h2>
+        <dl>
+            <dt>Username</dt><dd>{{ user.username }}</dd>
+            <dt>Nickname</dt><dd>{{ profile.nickname|default:"Not set" }}</dd>
+            <dt>Role</dt><dd>{{ role }}</dd>
+        </dl>
+        <form method="post" action="{% url 'profile' %}">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button>Save nickname</button>
+        </form>
+    </section>
+    <section class="panel">
+        <h2>My favorites</h2>
+        <h3>Armor <b>{{ armor_favorites|length }}</b></h3>
         {% for favorite in armor_favorites %}
-            <li>
-                <a href="{% url 'armor-detail' favorite.armor.pk %}">
-                    {{ favorite.armor.name }}
-                </a>
-            </li>
+            <a class="favorite" href="{% url 'armor-detail' favorite.armor.pk %}">{{ favorite.armor.name }} ↗</a>
         {% empty %}
-            <li>No favorite armor yet.</li>
+            <p>No favorites yet. <a href="{% url 'armor-list' %}">Browse armor</a></p>
         {% endfor %}
-    </ul>
-
-    <h3>Ammunition {{ ammunition_favorites.count }} </h3>
-    <ul>
+        <h3>Ammunition <b>{{ ammunition_favorites|length }}</b></h3>
         {% for favorite in ammunition_favorites %}
-            <li>
-                <a href="{% url 'ammunition-detail' favorite.ammunition.pk %}">
-                    {{ favorite.ammunition.name }}
-                </a>
-            </li>
+            <a class="favorite" href="{% url 'ammunition-detail' favorite.ammunition.pk %}">{{ favorite.ammunition.name }} ↗</a>
         {% empty %}
-            <li>No favorite ammunition yet.</li>
+            <p>No favorites yet. <a href="{% url 'ammo-list' %}">Browse ammunition</a></p>
         {% endfor %}
-    </ul>
-
-    <h3>Weapons</h3>
-    <ul>
+        <h3>Weapons <b>{{ weapon_favorites|length }}</b></h3>
         {% for favorite in weapon_favorites %}
-            <li>
-                <a href="{% url 'weapon-detail' favorite.weapon.pk %}">
-                    {{ favorite.weapon.name }}
-                </a>
-            </li>
+            <a class="favorite" href="{% url 'weapon-detail' favorite.weapon.pk %}">{{ favorite.weapon.name }} ↗</a>
         {% empty %}
-            <li>No favorite weapons yet.</li>
+            <p>No favorites yet. <a href="{% url 'weapon-list' %}">Browse weapons</a></p>
         {% endfor %}
-    </ul>
-
-</main>
-
-</body>
-</html>
+    </section>
+</div>
+{% endblock %}

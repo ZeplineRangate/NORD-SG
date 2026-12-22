@@ -1,80 +1,31 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Armor List | NORD-SG</title>
-    <link rel="stylesheet" href="{% static 'armor/style.css' %}">
-</head>
-<body>
-
-    {% include 'armor/navbar.html' %}
-
-    <h1>Norvinsk District Survival Guide</h1>
-
-    <h2>Armor Database</h2>
-
-    <form method="GET">
-        <input
-            type="text"
-            name="q"
-            placeholder="Search armor..."
-            value="{{ query }}"
-        >
-
-        <select name="category">
-            <option value="">All Categories</option>
-
-            <option value="BA"
-                {% if category == "BA" %}selected{% endif %}>
-                Body Armor
-            </option>
-
-            <option value="AC"
-                {% if category == "AC" %}selected{% endif %}>
-                Armored Chest Rig
-            </option>
-        </select>
-
-        <button type="submit">Search</button>
-
-    </form>
-
-    <ul>
-        {% for armor in armors %}
-            <li>
-                <a href="{% url 'armor-detail' armor.pk %}" target=_blank>
-                    {{ armor.name }}
-                    {% if perms.armor.delete_armor %}
-                        <form method="POST" action="{% url 'delete-armor' armor.pk %}">
-                            {% csrf_token %}
-                            <button type="submit">Delete</button>
-                        </form>
-                    {% endif %}
-                </a>
-
-            </li>
-
-        {% empty %}
-            <li>No armor records found.</li>
-        {% endfor %}
-    </ul>
-
-    <div>
-        {% if perms.armor.add_armor %}
-            <h2>Add Armor</h2>
-
-            <form method="POST">
-                {% csrf_token %}
-                {{ form.as_p }}
-                <button type="submit">Add Armor</button>
-            </form>
-        {% endif %}
-    </div>
-
-    <p>
-        <a href="{% url 'index' %}">Back to Home</a>
-    </p>
-
-</body>
-</html>
+{% extends 'armor/catalog.html' %}
+{% block title %}Armor{% endblock %}
+{% block categories %}
+<select name="category" aria-label="Category">
+    <option value="">All categories</option>
+    <option value="BA" {% if selected_category == 'BA' %}selected{% endif %}>Body armor</option>
+    <option value="AC" {% if selected_category == 'AC' %}selected{% endif %}>Armored chest rig</option>
+</select>
+{% endblock %}
+{% block records %}
+<div class="cards">
+{% for item in armors %}
+    <article data-record>
+        <a href="{% url 'armor-detail' item.pk %}">
+            <div class="visual armor" aria-hidden="true">{% include 'armor/equipment_image.html' with item=item art='armor' thumbnail=True only %}</div>
+            <div class="identity">
+                <small>{% include 'armor/armor_category.html' %}</small>
+                <h2>{{ item.name }}</h2>
+            </div>
+            <div class="stats"><span>Class <b>{{ item.armor_class }}</b></span><span>Durability <b>{{ item.durability }}</b></span></div>
+        </a>
+        {% if perms.armor.delete_armor %}{% include 'armor/delete.html' with route='delete-armor' %}{% endif %}
+    </article>
+{% empty %}
+    <p>No matching armor.</p>
+{% endfor %}
+</div>
+{% endblock %}
+{% block add %}
+{% if perms.armor.add_armor %}{% include 'armor/add.html' with kind='Armor' %}{% endif %}
+{% endblock %}

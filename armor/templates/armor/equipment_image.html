@@ -1,0 +1,280 @@
+{% load static %}
+{# Match by type and display name so image selection is independent of local primary keys. #}
+{% if art == 'ammunition' and item.name == 'M995' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-m995.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M855' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-m855.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M856A1' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-m856a1.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'SSA AP' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-ssa-ap.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '5.56x45mm FMJ' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M855A1 EPR' and item.caliber == '5.56x45mm' %}
+    {% static 'armor/equipment/556x45mm-m855a1.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N6 PS gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-ps-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N10 PP gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-pp-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N22 BP gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-bp-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N24 BS gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-bs-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7BT4 BT gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-bt-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N39 PPBS gs' and item.caliber == '5.45x39mm' %}
+    {% static 'armor/equipment/545x39mm-ppbs-gs-igolnik.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N12 BP gs' and item.caliber == '9x39mm' %}
+    {% static 'armor/equipment/9x39mm-bp-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'AP 6.3' and item.caliber == '9x19mm' %}
+    {% static 'armor/equipment/9x19mm-ap-63.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N31 PBP gzh' and item.caliber == '9x19mm' %}
+    {% static 'armor/equipment/9x19mm-pbp-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N21 Pst gzh' and item.caliber == '9x19mm' %}
+    {% static 'armor/equipment/9x19mm-pst-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M882 FMJ' and item.caliber == '9x19mm' %}
+    {% static 'armor/equipment/9x19mm-fmj-m882.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'TC AP' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-bs-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'Ball 11 LR' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m80.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '57-N-231 PS gzh' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-ps-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N23 BP gzh' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-bp-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x39mm FMJ' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x39mm HP' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-hp.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'MAI AP' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-mai-ap.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N27 PP gzh' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-pp-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x39mm SP' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-sp.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '57-T-231PM1 T-45M1 gzh' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-t-45m1-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '57-N-231U US gzh' and item.caliber == '7.62x39mm' %}
+    {% static 'armor/equipment/762x39mm-us-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N1 PS gzh' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-ps-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7BT1 BT gzh' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-bt-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x54mmR FMJ' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'HP BT' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-hp-bt.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N37 BS gs' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-bs-gs.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '57-N-323S LPS gzh' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-lps-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7N14 SNB gzh' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-snb-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'SP BT' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-sp-bt.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7T2M T-46M gzh' and item.caliber == '7.62x54mmR' %}
+    {% static 'armor/equipment/762x54mm-r-t-46m-gzh.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.300 BLK AP' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-blackout-ap.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.300 BLK BCP FMJ' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-blackout-bcp-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'CBJ' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-blackout-cbj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.300 BLK M62 Tracer' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-blackout-m62-tracer.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'V-Max' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-blackout-v-max.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.300 Whisper' and item.caliber == '.300 BLK' %}
+    {% static 'armor/equipment/300-whisper.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x51mm BCP FMJ' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-bcp-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M61 AP' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m61.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '7.62x51mm M62 Tracer' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m62-tracer.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M80 Ball' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m80.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M80A1 EPR' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m80a1.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M993 AP' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-m993.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'TCW SP' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-tcw-sp.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'Ultra Nosler' and item.caliber == '7.62x51mm' %}
+    {% static 'armor/equipment/762x51mm-ultra-nosler.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.338 LM AP' and item.caliber == '.338 LM' %}
+    {% static 'armor/equipment/338-lapua-magnum-ap.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.338 LM FMJ' and item.caliber == '.338 LM' %}
+    {% static 'armor/equipment/338-lapua-magnum-fmj.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'TAC-X' and item.caliber == '.338 LM' %}
+    {% static 'armor/equipment/338-lapua-magnum-tac-x.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'UCW' and item.caliber == '.338 LM' %}
+    {% static 'armor/equipment/338-lapua-magnum-ucw.webp' as photo %}
+{% elif art == 'ammunition' and item.name == '.50 BMG HP' and item.caliber == '.50 BMG' %}
+    {% static 'armor/equipment/50-bmg-hp.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M21 Tracer' and item.caliber == '.50 BMG' %}
+    {% static 'armor/equipment/50-bmg-m21.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M33 Ball' and item.caliber == '.50 BMG' %}
+    {% static 'armor/equipment/50-bmg-m33.webp' as photo %}
+{% elif art == 'ammunition' and item.name == 'M903 SLAP' and item.caliber == '.50 BMG' %}
+    {% static 'armor/equipment/50-bmg-m903-slap.webp' as photo %}
+{% elif art == 'armor' and item.name == '6B43 Zabralo-Sh' %}
+    {% static 'armor/equipment/6b43-zabralo-sh-body-armor-emr.webp' as photo %}
+    {% static 'armor/equipment/thumbs/6b43-zabralo-sh-body-armor-emr.webp' as preview %}
+{% elif art == 'armor' and item.name == 'IOTV Gen 4' %}
+    {% static 'armor/equipment/iotv-gen4-body-armor-assault-kit-multicam.webp' as photo %}
+    {% static 'armor/equipment/thumbs/iotv-gen4-body-armor-assault-kit-multicam.webp' as preview %}
+{% elif art == 'armor' and item.name == 'MF-UNTAR' %}
+    {% static 'armor/equipment/mf-untar-body-armor.webp' as photo %}
+    {% static 'armor/equipment/thumbs/mf-untar-body-armor.webp' as preview %}
+{% elif art == 'armor' and item.name == 'Spiritus Systems LV-119 (BDv1)' %}
+    {% static 'armor/equipment/spiritus-systems-lv-119-plate-carrier-black-division-v1.webp' as photo %}
+    {% static 'armor/equipment/thumbs/spiritus-systems-lv-119-plate-carrier-black-division-v1.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-74N' %}
+    {% static 'armor/equipment/kalashnikov-ak-74n-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-74n-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'TOZ Simonov SKS' %}
+    {% static 'armor/equipment/toz-simonov-sks-762x39-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/toz-simonov-sks-762x39-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKS-74U' %}
+    {% static 'armor/equipment/kalashnikov-aks-74u-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-aks-74u-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKS-74UN' %}
+    {% static 'armor/equipment/kalashnikov-aks-74un-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-aks-74un-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKS-74UB' %}
+    {% static 'armor/equipment/kalashnikov-aks-74ub-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-aks-74ub-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Molot Arms Simonov OP-SKS' %}
+    {% static 'armor/equipment/molot-arms-simonov-op-sks-762x39-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/molot-arms-simonov-op-sks-762x39-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKM' %}
+    {% static 'armor/equipment/kalashnikov-akm-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-akm-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Molot Arms VPO-136 Vepr-KM' %}
+    {% static 'armor/equipment/molot-arms-vpo-136-vepr-km-762x39-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/molot-arms-vpo-136-vepr-km-762x39-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKMS' %}
+    {% static 'armor/equipment/kalashnikov-akms-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-akms-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKMN' %}
+    {% static 'armor/equipment/kalashnikov-akmn-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-akmn-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKS-74N' %}
+    {% static 'armor/equipment/kalashnikov-aks-74n-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-aks-74n-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKMSN' %}
+    {% static 'armor/equipment/kalashnikov-akmsn-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-akmsn-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-74M' %}
+    {% static 'armor/equipment/kalashnikov-ak-74m-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-74m-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-101' %}
+    {% static 'armor/equipment/kalashnikov-ak-101-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-101-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-102' %}
+    {% static 'armor/equipment/kalashnikov-ak-102-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-102-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-103' %}
+    {% static 'armor/equipment/kalashnikov-ak-103-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-103-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-104' %}
+    {% static 'armor/equipment/kalashnikov-ak-104-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-104-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-105' %}
+    {% static 'armor/equipment/kalashnikov-ak-105-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-105-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'HK 416A5' %}
+    {% static 'armor/equipment/hk-416a5-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/hk-416a5-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'RPK-16' %}
+    {% static 'armor/equipment/rpk-16-545x39-light-machine-gun.webp' as photo %}
+    {% static 'armor/equipment/thumbs/rpk-16-545x39-light-machine-gun.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-74' %}
+    {% static 'armor/equipment/kalashnikov-ak-74-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-74-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AKS-74' %}
+    {% static 'armor/equipment/kalashnikov-aks-74-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-aks-74-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'ADAR 2-15' %}
+    {% static 'armor/equipment/adar-2-15-556x45-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/adar-2-15-556x45-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Desert Tech MDR' %}
+    {% static 'armor/equipment/desert-tech-mdr-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/desert-tech-mdr-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Lone Star TX-15 DML' %}
+    {% static 'armor/equipment/lone-star-tx-15-dml-556x45-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/lone-star-tx-15-dml-556x45-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'SIG MCX' %}
+    {% static 'armor/equipment/sig-mcx-300-blackout-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/sig-mcx-300-blackout-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'CMMG Mk47 Mutant' %}
+    {% static 'armor/equipment/cmmg-mk47-mutant-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/cmmg-mk47-mutant-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'FN SCAR-L' %}
+    {% static 'armor/equipment/fn-scar-l-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/fn-scar-l-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'HK G36' %}
+    {% static 'armor/equipment/hk-g36-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/hk-g36-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Rifle Dynamics RD-704' %}
+    {% static 'armor/equipment/rifle-dynamics-rd-704-762x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/rifle-dynamics-rd-704-762x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'SAG AK-545' %}
+    {% static 'armor/equipment/sag-ak-545-545x39-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/sag-ak-545-545x39-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'SAG AK-545 Short' %}
+    {% static 'armor/equipment/sag-ak-545-short-545x39-carbine.webp' as photo %}
+    {% static 'armor/equipment/thumbs/sag-ak-545-short-545x39-carbine.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Steyr AUG A1' %}
+    {% static 'armor/equipment/steyr-aug-a1-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/steyr-aug-a1-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Steyr AUG A3' %}
+    {% static 'armor/equipment/steyr-aug-a3-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/steyr-aug-a3-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov AK-12' %}
+    {% static 'armor/equipment/kalashnikov-ak-12-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-ak-12-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Degtyarev RPD' %}
+    {% static 'armor/equipment/degtyarev-rpd-762x39-machine-gun.webp' as photo %}
+    {% static 'armor/equipment/thumbs/degtyarev-rpd-762x39-machine-gun.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Degtyarev RPDN' %}
+    {% static 'armor/equipment/degtyarev-rpdn-762x39-machine-gun.webp' as photo %}
+    {% static 'armor/equipment/thumbs/degtyarev-rpdn-762x39-machine-gun.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Aklys Defense Velociraptor' %}
+    {% static 'armor/equipment/aklys-defense-velociraptor-300-blackout-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/aklys-defense-velociraptor-300-blackout-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Colt M16A1' %}
+    {% static 'armor/equipment/colt-m16a1-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/colt-m16a1-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Colt M16A2' %}
+    {% static 'armor/equipment/colt-m16a2-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/colt-m16a2-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Custom Guns NL545 (DI)' %}
+    {% static 'armor/equipment/custom-guns-nl545-di-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/custom-guns-nl545-di-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Custom Guns NL545 (GP)' %}
+    {% static 'armor/equipment/custom-guns-nl545-gp-545x39-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/custom-guns-nl545-gp-545x39-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Howa Type 20' %}
+    {% static 'armor/equipment/howa-type-20-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/howa-type-20-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Colt M4A1' %}
+    {% static 'armor/equipment/colt-m4a1-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/colt-m4a1-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Radian Model 1' %}
+    {% static 'armor/equipment/radian-weapons-model-1-fa-556x45-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/radian-weapons-model-1-fa-556x45-assault-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'Kalashnikov PKM' %}
+    {% static 'armor/equipment/kalashnikov-pkm-762x54r-machine-gun.webp' as photo %}
+    {% static 'armor/equipment/thumbs/kalashnikov-pkm-762x54r-machine-gun.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'KAC SR-25' %}
+    {% static 'armor/equipment/knights-armament-company-sr-25-762x51-marksman-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/knights-armament-company-sr-25-762x51-marksman-rifle.webp' as preview %}
+{% elif art == 'weapon' and item.name == 'AS VAL MOD.4' %}
+    {% static 'armor/equipment/as-val-mod4-9x39-special-assault-rifle.webp' as photo %}
+    {% static 'armor/equipment/thumbs/as-val-mod4-9x39-special-assault-rifle.webp' as preview %}
+{% endif %}
+{% if photo %}
+    <img src="{% if thumbnail and preview %}{{ preview }}{% else %}{{ photo }}{% endif %}" alt="{% if not thumbnail %}{{ item.name }}{% endif %}" decoding="async" {% if thumbnail %}loading="lazy"{% endif %}>
+{% endif %}
