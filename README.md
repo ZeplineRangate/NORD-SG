@@ -1,261 +1,288 @@
 # Norvinsky Survival Guide (NORD-SG)
 
-## Project Overview
+A Django-based equipment database and comparison platform for Escape from Tarkov.
 
-Norvinsky Survival Guide (NORD-SG) is a Django-based web application for browsing, managing, and comparing equipment from *Escape from Tarkov*.
+Norvinsky Survival Guide helps players explore equipment specifications,
+compare ammunition performance, and maintain personal collections of
+weapons, ammunition, and armor.
 
-The application focuses on three equipment categories:
+Originally developed as an academic term project, NORD-SG combines
+relational database design, server-side rendering, user authentication,
+and permission-based equipment management.
 
-- **Weapons:** Weapon specifications such as caliber, fire rate, ergonomics, and recoil.
-- **Ammunition:** Ammunition statistics including damage, penetration, armor damage, and muzzle velocity.
-- **Armor:** Body armor, armored rigs, and ballistic plates, including armor class, durability, and protection areas.
+## Preview
 
-The project also includes equipment searching, user authentication, favorites, and equipment management features.
+### Ammunition Comparison
 
-## Requirements
-The following instructions explain how to set up and run the project locally. In the future, this project may be deployed and hosted online, allowing users to access the application directly through a web browser.
+![Ammunition Comparison](docs/screenshots/comparison.png)
 
-The only software required to be installed beforehand is **Python 3**.
+### Equipment Database
 
-Django and other Python dependencies can be installed using the instructions below. A virtual environment is recommended to keep project dependencies separate from other Python installations.
+| Weapons | Armor |
+|:---:|:---:|
+| ![Weapons](docs/screenshots/weapons.png) | ![Armor](docs/screenshots/armor.png) |
 
-No separate database server is required because the project uses SQLite.
+### User Profile and Favorites
 
-## 1. Download and Extract the Project
+![User Profile](docs/screenshots/profile.png)
 
-Download the project ZIP file and extract it to a directory of your choice.
+### Homepage
 
-Open a terminal or command prompt and navigate to the extracted project directory containing `manage.py`.
+![Homepage](docs/screenshots/home.png)
 
-For example:
+
+## Features
+
+### Equipment Database
+
+Browse and search three categories of equipment.
+
+| Category | Specifications |
+|---|---|
+| Weapons | Caliber, fire rate, ergonomics, vertical and horizontal recoil |
+| Ammunition | Caliber, penetration, damage, armor damage, muzzle velocity |
+| Armor | Armor class, durability, plate support, protection areas |
+
+Each equipment entry has a dedicated detail page containing its
+specifications and description.
+
+### Search and Filtering
+
+- Search weapons and armor by name.
+- Filter weapons and armor by category.
+- Search ammunition by name or caliber.
+- Perform case-insensitive partial keyword searches.
+
+### Ammunition Comparison
+
+Compare two ammunition types side by side to evaluate differences
+in damage, penetration, armor damage, and muzzle velocity.
+
+### User Accounts and Personalization
+
+- User registration and authentication
+- Editable user profiles and nicknames
+- Persistent equipment favorites
+- Dedicated profile page with categorized collections
+- User role display
+
+### Equipment Management
+
+- Equipment creation and deletion
+- Django model-level permissions
+- Server-side form validation
+- Django administration interface
+
+## Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Language | Python |
+| Backend | Django 6.1 |
+| Frontend | HTML5, CSS3, Django Templates |
+| Database | SQLite |
+| Data Access | Django ORM |
+| Authentication | Django Authentication System |
+| Configuration | django-environ |
+| Version Control | Git |
+
+## Architecture and Design
+
+NORD-SG follows Django's Model-Template-View (MTV) architecture.
+
+- **Models** define equipment entities, user profiles, and relationships.
+- **Templates** render equipment listings, detail pages, and user interfaces.
+- **Views** handle HTTP requests, form validation, database queries,
+  and application logic.
+
+### Database Design
+
+The application contains seven custom database models.
+
+| Model | Responsibility |
+|---|---|
+| UserProfile | Extends the authentication user with an optional nickname |
+| Armor | Stores armor specifications and protection information |
+| Ammunition | Stores ammunition and ballistic statistics |
+| Weapon | Stores weapon specifications |
+| ArmorFavorite | Associates users with saved armor |
+| AmmunitionFavorite | Associates users with saved ammunition |
+| WeaponFavorite | Associates users with saved weapons |
+
+User profiles use a one-to-one relationship with Django's configured
+user model.
+
+Favorites are implemented through dedicated association models,
+allowing each relationship to store its creation timestamp.
+
+Database-level unique constraints prevent users from saving the same
+equipment entry more than once.
+
+### Query Optimization
+
+The profile view uses Django's `select_related()` to retrieve favorite
+records and their associated equipment in a single query per category.
+
+This reduces additional database queries when rendering collections
+and avoids the N+1 query problem for these relationships.
+
+### Authentication and Authorization
+
+The application uses Django's built-in authentication framework
+for account registration, login, and access control.
+
+Authenticated users can manage their profiles and personal favorites.
+
+Equipment management uses Django's model-level permission system.
+State-changing operations such as deleting equipment and toggling
+favorites are restricted to POST requests.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.12 or 3.13 recommended
+- Git
+- pip
+
+SQLite is included with standard Python installations.
+No separate database server is required.
+
+### 1. Clone the Repository
 
 ```bash
-cd termproject
+git clone https://github.com/ZeplineRangate/NORD-SG.git
+cd NORD-SG
 ```
 
-All subsequent commands should be executed from the directory containing `manage.py`.
+### 2. Create a Virtual Environment
 
-## 2. Create a Virtual Environment
-
-A virtual environment allows the project to use its own Python packages without affecting other projects.
-
-**Windows:**
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment in Command Prompt:
-
-```cmd
-.venv\Scripts\activate.bat
-```
-
-Or in PowerShell:
+**Windows (PowerShell)**
 
 ```powershell
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-**macOS / Linux:**
+**macOS / Linux**
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-Once activated, the terminal should display `(.venv)` before the command prompt.
-
-If `pip` is unavailable, try:
-
-```bash
-python -m ensurepip --upgrade
-```
-
-## 3. Install Dependencies
-
-With the virtual environment activated, install the required Python packages:
+### 3. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-This installs the dependencies listed in `requirements.txt`, including Django.
+### 4. Configure Environment Variables
 
-If the project does not include a `requirements.txt` file and only uses Django, install Django manually:
+Create a `.env` file from the provided example.
 
-```bash
-python -m pip install Django
+**Windows (PowerShell)**
+
+```powershell
+Copy-Item .env.example .env
 ```
 
-No additional database installation is necessary.
+**macOS / Linux**
 
-## 4. Initialize the Database
+```bash
+cp .env.example .env
+```
 
-The project uses Django's SQLite database.
+Generate a local secret key.
 
-Run the following command to apply database migrations:
+```bash
+python -c "import secrets; print(secrets.token_urlsafe(50))"
+```
+
+Replace the placeholder in `.env` with the generated value.
+
+```dotenv
+SECRET_KEY=your-generated-secret-key
+```
+
+Keep the `.env` file private and exclude it from version control.
+
+### 5. Initialize the Database
+
+Apply database migrations.
 
 ```bash
 python manage.py migrate
 ```
 
-This creates the necessary database tables if they do not already exist.
-
-If changes have been made to the models and migrations need to be generated, run:
+Load the included demonstration dataset.
 
 ```bash
-python manage.py makemigrations
-python manage.py migrate
+python manage.py loaddata equipment
 ```
 
-If an existing `db.sqlite3` database is included with the project, Django will use it according to the database configuration in `termproject/settings.py`.
+The initial dataset contains 13 equipment entries.
 
-## 5. Create an Administrator Account
+| Category | Records |
+|---|---:|
+| Weapons | 5 |
+| Ammunition | 4 |
+| Armor | 4 |
 
-To access Django's administration interface and manage application data, create a superuser:
+The fixture contains equipment records only.
+User accounts and personal favorites are excluded.
+
+### 6. Create an Administrator Account (Optional)
 
 ```bash
 python manage.py createsuperuser
 ```
 
-Follow the prompts to enter a username, email address (optional), and password.
+Follow the prompts to configure an administrator account.
 
-This account can be used to access the Django admin interface and perform administrative operations.
-
-## 6. Run the Development Server
-
-Start the Django development server:
+### 7. Start the Development Server
 
 ```bash
 python manage.py runserver
 ```
 
-By default, the server runs at:
+Open the application in your browser.
 
-**http://127.0.0.1:8000/**
+- [Application](http://127.0.0.1:8000/)
+- [Administration](http://127.0.0.1:8000/admin/)
 
-Open this address in a web browser to access Norvinsky Survival Guide.
+## Project Structure
 
-To access the Django administration interface, visit:
+| Path | Purpose |
+|---|---|
+| `armor/models.py` | Database models and constraints |
+| `armor/views.py` | Request handling and application logic |
+| `armor/forms.py` | Form definitions and validation |
+| `armor/urls.py` | Application URL routing |
+| `armor/admin.py` | Administration configuration |
+| `armor/templates/` | Server-rendered HTML templates |
+| `armor/static/` | Stylesheets and static assets |
+| `armor/fixtures/` | Demonstration dataset |
+| `armor/migrations/` | Database schema migrations |
+| `termproject/` | Django project configuration |
+| `.env.example` | Environment configuration template |
+| `requirements.txt` | Python dependencies |
 
-**http://127.0.0.1:8000/admin/**
+## Potential Improvements
 
-Log in using the superuser account created in the previous step.
+- Expand the equipment database.
+- Implement weapon and armor comparison.
+- Add automated tests for authentication and permissions.
+- Improve responsive layouts and mobile accessibility.
+- Introduce pagination for larger equipment collections.
 
-To stop the server, press `Ctrl + C` in the terminal.
+## Disclaimer
 
-## 7. Using the Application
+NORD-SG is an unofficial educational project.
 
-After starting the server, users can:
+Escape from Tarkov and related game content belong to their
+respective owners. This project is not affiliated with or endorsed
+by Battlestate Games.
 
-1. Browse equipment across the Weapons, Ammunition, and Armor categories.
-2. Search for equipment and view its detailed specifications.
-3. Compare ammunition statistics.
-4. Register an account and log in.
-5. Save equipment to their favorites.
-6. Access equipment management features according to their account permissions.
-
-Administrators can also manage database records through the Django administration interface.
-
-If the database is empty, equipment records must be added before they appear in the application.
-
-## 8. Project Structure
-
-The main Django project is organized as follows:
-
-```text
-termproject/
-│
-├── manage.py
-├── requirements.txt
-├── db.sqlite3
-│
-├── termproject/
-│   ├── settings.py
-│   ├── urls.py
-│   ├── asgi.py
-│   └── wsgi.py
-│
-└── armor/
-    ├── models.py
-    ├── views.py
-    ├── urls.py
-    ├── admin.py
-    ├── migrations/
-    └── templates/
-        └── armor/
-```
-
-Important files:
-
-- `manage.py`: Django command-line utility for running and managing the application.
-- `termproject/settings.py`: Project configuration, installed applications, and database settings.
-- `termproject/urls.py`: Main URL routing configuration.
-- `armor/models.py`: Database models for equipment.
-- `armor/views.py`: Application request handling and business logic.
-- `armor/urls.py`: URL routes for application features.
-- `armor/admin.py`: Django administration configuration.
-- `armor/templates/armor/`: HTML templates used to render application pages.
-- `db.sqlite3`: SQLite database file, created when migrations are applied if not already present.
-
-## 9. Troubleshooting
-
-### Django is not installed
-
-If the terminal displays `ModuleNotFoundError: No module named 'django'`, ensure the virtual environment is activated and install the dependencies:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Database tables do not exist
-
-If Django reports a missing database table, apply the migrations:
-
-```bash
-python manage.py migrate
-```
-
-### Port 8000 is already in use
-
-Start the development server on another port:
-
-```bash
-python manage.py runserver 8001
-```
-
-Then open:
-
-http://127.0.0.1:8001/
-
-### Virtual environment is not activated
-
-Make sure the virtual environment is activated before installing dependencies or running the application.
-
-## 10. Shutting Down
-
-Press `Ctrl + C` to stop the development server.
-
-To deactivate the virtual environment, run:
-
-```bash
-deactivate
-```
-
-## Technologies Used
-
-- Python 3
-- Django
-- SQLite
-- HTML and CSS
-- Django Template System
-- Django Authentication System
-
-## Notes
-
-This application was developed as an academic term project and is intended to run locally using Django's development server.
-
-The development server is not intended for production deployment.
-
-*Escape from Tarkov* and related game content belong to their respective owners. This project is an unofficial educational application.
+The application is currently intended for local development
+and demonstration purposes.
