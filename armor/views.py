@@ -1,6 +1,5 @@
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
-from unicodedata import category
 from django.contrib.auth.forms import UserCreationForm
 from django.core.exceptions import PermissionDenied
 from .models import Armor, Ammunition, Weapon, ArmorFavorite, AmmunitionFavorite, WeaponFavorite, UserProfile
@@ -18,6 +17,9 @@ def index(request):
 
 def armor_list(request):
     if request.method == 'POST':
+        if not request.user.has_perm('armor.add_armor'):
+            raise PermissionDenied
+
         form = ArmorForm(request.POST)
 
         if form.is_valid():
@@ -86,7 +88,7 @@ def delete_armor(request, pk):
 
 @require_POST
 def delete_ammunition(request, pk):
-    if not request.user.has_perm('armor.delete_armor'):
+    if not request.user.has_perm('armor.delete_ammunition'):
         raise PermissionDenied
 
     ammo = get_object_or_404(Ammunition, pk=pk)
