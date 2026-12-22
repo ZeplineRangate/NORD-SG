@@ -67,6 +67,13 @@ main button, .action { padding-inline:24px; cursor:pointer; background:var(--but
 main button:hover, .action:hover { color:white }
 .search, .compare-form { display:flex; align-items:center; gap:12px }
 .search { padding-bottom:22px; border-bottom:1px solid var(--line); margin-bottom:24px }
+.field-wash { width:100%; min-width:0; background:var(--panel) }
+.field-wash :is(input, textarea) { display:block; background:transparent }
+.field-wash :is(input, textarea):focus { outline:none; border-color:var(--button-outline) }
+.field-wash input:focus::placeholder { color:#e0eaee }
+@media (forced-colors:active) {
+    .field-wash :is(input, textarea):focus { outline:2px solid Highlight; outline-offset:-2px }
+}
 .search select { width:25% }
 .search button, .search a { flex:none; white-space:nowrap }
 .search a { padding:10px 0 10px 4px }
@@ -83,6 +90,9 @@ label select, label + :is(input,textarea,select) { margin-top:6px }
 details, #compare, .description { margin-top:32px }
 summary { color:var(--button-outline); cursor:pointer }
 .edit { max-width:720px }
+.edit .field-wash { display:block; margin-top:6px }
+.edit input[type=checkbox] { accent-color:var(--button-outline) }
+.edit :focus-visible, .panel summary:focus-visible { outline-color:var(--button-outline) }
 .errorlist, [aria-invalid=true] { color:#ffb3a7; border-color:#ff9283 }
 .helptext, .auth ul { font-size:14px; color:var(--muted); display:block; margin-top:6px }
 .auth .errorlist { color:#ffb3a7 }
@@ -185,12 +195,12 @@ article.row-wave:hover .visual {
     .search { flex-wrap:wrap; gap:8px }
     .search select { width:0; flex:1 }
     .search button { padding-inline:14px }
-    .search input:only-of-type { flex:auto }
+    .search .field-wash { flex:auto }
     .scroll table { min-width:665px; font-size:14px }
     .scroll th, .scroll td { padding:13px 10px }
     .scroll th:first-child { width:110px; max-width:110px }
     .scroll thead th { font-size:11px }
-    .search:not(:has(select)) input { width:0; flex:1 }
+    .search:not(:has(select)) .field-wash { width:0; flex:1 }
     .rows .stats { width:100%; padding-top:0 }
     .rows .stats b { font-size:14px }
     .rows .visual { display:grid; width:100% }

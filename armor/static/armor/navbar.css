@@ -28,11 +28,13 @@
 }
 
 /* The curved ends extend beyond the button when the fill is complete. */
+.field-wash,
 :is(main button, .actions a, .action, #database a):not(.delete button) {
     position:relative;
     isolation:isolate;
     overflow:hidden;
 }
+.field-wash::before,
 :is(main button, .actions a, .action, #database a):not(.delete button)::before {
     content:"";
     position:absolute;
@@ -45,10 +47,11 @@
     transform:translateX(var(--wash-exit, -100%));
     transition:transform 360ms cubic-bezier(.22,.65,.35,1);
 }
+.field-wash:focus-within::before,
 :is(main button, .actions a, .action, #database a):not(.delete button):is(:hover,:focus-visible)::before {
     transform:translateX(0);
 }
 .wash-reset::before { transition:none !important }
 @media (prefers-reduced-motion:reduce) {
-    :is(main button, .actions a, .action, #database a)::before { transition:none }
+    :is(main button, .actions a, .action, #database a, .field-wash)::before { transition:none }
 }

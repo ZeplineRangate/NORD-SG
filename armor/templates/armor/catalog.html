@@ -7,7 +7,9 @@
     {% block shortcut %}{% endblock %}
 </header>
 <form id="catalog-search" class="search" method="get">
-    <input type="search" name="q" value="{{ query }}" aria-label="Search equipment" placeholder="{% block placeholder %}Search by name{% endblock %}">
+    <span class="field-wash">
+        <input type="search" name="q" value="{{ query }}" aria-label="Search equipment" placeholder="{% block placeholder %}Search by name{% endblock %}">
+    </span>
     {% block categories %}{% endblock %}
     <button>Search</button>
     {% if query or category or selected_category %}<a href="{{ request.path }}">Clear</a>{% endif %}

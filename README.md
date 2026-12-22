@@ -32,6 +32,17 @@ Select a screenshot to view it at full size.
 
 [![M995 and M855 compared side by side](docs/screenshots/comparison.png)](docs/screenshots/comparison.png)
 
+### Adding Equipment
+
+Users with permission to add equipment can expand the form below each catalog. The active field turns light blue, just like the search box in the weapons preview.
+
+<details>
+<summary>View the Add Armor form</summary>
+
+[![Add Armor form with the Name field focused](docs/screenshots/add-armor.png)](docs/screenshots/add-armor.png)
+
+</details>
+
 ## Features
 
 ### Equipment Database
