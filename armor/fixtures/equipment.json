@@ -1,0 +1,180 @@
+[
+{
+    "model": "armor.armor",
+    "pk": 1,
+    "fields": {
+        "name": "6B43 Zabralo-Sh",
+        "category": "BA",
+        "armor_class": 3,
+        "durability": 350,
+        "plate": true,
+        "side_plate": true,
+        "protection_area": "Thorax, Back, Stomach, Sides, Throat, Neck, Shoulder, Groin",
+        "description": ""
+    }
+},
+{
+    "model": "armor.armor",
+    "pk": 2,
+    "fields": {
+        "name": "IOTV Gen 4",
+        "category": "BA",
+        "armor_class": 3,
+        "durability": 212,
+        "plate": true,
+        "side_plate": true,
+        "protection_area": "Thorax, Back, Stomach, Sides, Shoulder, Throat, Neck,",
+        "description": ""
+    }
+},
+{
+    "model": "armor.armor",
+    "pk": 3,
+    "fields": {
+        "name": "MF-UNTAR",
+        "category": "BA",
+        "armor_class": 3,
+        "durability": 100,
+        "plate": false,
+        "side_plate": false,
+        "protection_area": "Thorax, Back, Stomach, Sides",
+        "description": ""
+    }
+},
+{
+    "model": "armor.armor",
+    "pk": 4,
+    "fields": {
+        "name": "Spiritus Systems LV-119 (BDv1)",
+        "category": "AC",
+        "armor_class": 3,
+        "durability": 88,
+        "plate": true,
+        "side_plate": false,
+        "protection_area": "Thorax, Back",
+        "description": "A highly customizable modular plate carrier by Spiritus Systems, built for maximum comfort in combat. Black version. This setup is equipped with breaching charges and multiple GP pouches for maximum equipment flexibility."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 4,
+    "fields": {
+        "name": "M855A1 EPR",
+        "caliber": "5.56x45mm",
+        "penetration": 44,
+        "damage": 49,
+        "armorDamage": 47.0,
+        "muzzleV": 945,
+        "description": "A 5.56x45mm NATO M855A1 cartridge with a 4 gram armor-piercing bullet with a steel penetrator tip over a copper alloy core with a copper semi-jacket in a brass case. This cartridge was designed to improve the penetration capabilities of the 5.56x45mm NATO M855 cartridge of the United States Army, being able to pierce basic and intermediate body ballistic protections, however, due to its design, it has a high bounce probability on various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 7,
+    "fields": {
+        "name": "7N39 Igolnik",
+        "caliber": "5.45x39mm",
+        "penetration": 62,
+        "damage": 37,
+        "armorDamage": 59.0,
+        "muzzleV": 905,
+        "description": "A 5.45x39mm PPBS gs (GRAU Index - 7N39) cartridge with a 4 gram armor-piercing bullet with a pointed tungsten carbide core with two-layer jacket, a lead interior and a bimetallic exterior, in a steel case. This experimental cartridge was developed by TsNIITochMash and TechKomplekt under the name of PPBS (Povyshennoy Probivayemosti, Broneboynyy Serdechnik - \"Increased Penetration, Armor-Piercing Core\") \"Ilgólnik\" (\"Needlecase\") based on the 5.45x39mm BS gs cartridge to increase its penetration capabilities, providing excellent results against the most modern specialized ballistic body protections, in addition to being capable of piercing light covers and light armored vehicles, however, due to its design, it has a high bounce probability off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 9,
+    "fields": {
+        "name": "7N12 BP gs",
+        "caliber": "9x39mm",
+        "penetration": 54,
+        "damage": 58,
+        "armorDamage": 69.0,
+        "muzzleV": 295,
+        "description": "A 9x39 mm BP gs (GRAU Index - 7N12) special cartridge with a 15.5 gram subsonic armor-piercing bullet with a hardened carbon steel core with a two-layer semi-jacket, a lead interior and a bimetallic exterior, in a steel case. This BP cartridge (Bronebóynaya Púlya - \"Armor-Piercing Bullet\") was developed in the early 2000s based on the 9x39mm SP-6 cartridge to improve its design and penetration capabilities, resulting in an improvement at piercing most models of specialized ballistic body protections, in addition to provide a significant stopping power effect. However, due to its design, it has a high probability of bouncing off various surfaces."
+    }
+},
+{
+    "model": "armor.ammunition",
+    "pk": 10,
+    "fields": {
+        "name": "M882 FMJ",
+        "caliber": "9x19mm",
+        "penetration": 18,
+        "damage": 56,
+        "armorDamage": 35.0,
+        "muzzleV": 385,
+        "description": "US Military 9mm ammunition is some of the most reliable ammunition available in the market, great for target shooting, plinking and practice. Loaded with M882 124-grain full metal jacket bullets rated at 1140 fps, this cartridge is considered +P (but slightly less than +P+) ammo. These increased pressure cartridges travel farther and penetrate better than standard 9mm rounds."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 1,
+    "fields": {
+        "name": "Colt M4A1",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 55.0,
+        "vertical_recoil": 78,
+        "horizontal_recoil": 224,
+        "description": "The Colt M4A1 carbine is a fully automatic variant of the basic M4 Carbine and was primarily designed for special operations use. However, U.S. Special Operations Command (USSOCOM) was soon to adopt the M4A1 for almost all special operations units, followed later by general introduction of the M4A1 into service with the U.S. Army and Marine Corps."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 2,
+    "fields": {
+        "name": "Radian Model 1",
+        "category": "AR",
+        "caliber": "5.56x45mm",
+        "fire_rate": 800,
+        "ergonomics": 71.0,
+        "vertical_recoil": 58,
+        "horizontal_recoil": 174,
+        "description": "Radian Model 1 Full Auto, an AR-15 platform assault rifle chambered for 5.56x45 NATO. The rifle is positioned as a reliable, high-quality, and accurate system for professional and sporting use. Manufactured by Radian Weapons."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 3,
+    "fields": {
+        "name": "Kalashnikov PKM",
+        "category": "MG",
+        "caliber": "7.62x54mmR",
+        "fire_rate": 650,
+        "ergonomics": 13.0,
+        "vertical_recoil": 81,
+        "horizontal_recoil": 301,
+        "description": "PKM (Pulemyot Kalashnikova Modernizirovanny - \"Kalashnikov's Machine Gun Modernized\") is a modernized version of Kalashnikov PK machine gun, operating with 7.62x54R ammunition. The PKM proved to be a powerful, simple, reliable and effective weapon. It was in demand for many decades, starting from the late 60s of the last century and up to the present time. Manufactured by V.A. Degtyarev Plant."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 4,
+    "fields": {
+        "name": "KAC SR-25",
+        "category": "SAR",
+        "caliber": "7.62x51mm",
+        "fire_rate": 700,
+        "ergonomics": 59.5,
+        "vertical_recoil": 94,
+        "horizontal_recoil": 216,
+        "description": "The SR-25 Precision Rifle is the latest evolution of the precision 7.62mm NATO semi-automatic rifle. An ambidextrous bolt release, selector, and magazine release offers the left-handed user the ergonomic advantages inherent to AR15 based controls, as well as giving right-handed users alternate methods of manipulation to increase efficiency of movement. The Drop-In 2-Stage Trigger serves as an aid to long range precision marksmanship. The E2 bolt and gas system provides superior reliability in function whether suppressed or unsuppressed. Comes in black and taupe."
+    }
+},
+{
+    "model": "armor.weapon",
+    "pk": 5,
+    "fields": {
+        "name": "AS VAL MOD.4",
+        "category": "AR",
+        "caliber": "9x39mm",
+        "fire_rate": 900,
+        "ergonomics": 46.5,
+        "vertical_recoil": 40,
+        "horizontal_recoil": 147,
+        "description": "AS VAL MOD.4 is the fourth special modification of the integrally suppressed assault rifle, intended for Russian special operations units and task groups. The MOD.4 features improved controls: an enlarged magazine release button, additional safety selector lever, and an integrated custom charging handle. Developed by members of the BEAR Norvinsk brigade. \r\n90M's favorite."
+    }
+}
+]
